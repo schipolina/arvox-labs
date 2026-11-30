@@ -1,0 +1,37 @@
+# Arvox Labs — instrucciones para Claude Code
+
+Carpeta central de **Arvox Labs**, la empresa de software de Santiago y su hermano Luciano (Tucumán). Acá se trabaja todo lo que no es código de una app: la página web, la marca, el contenido de redes y la planificación. Respondé en español. Los comandos, para PowerShell (Windows 11).
+
+## Proyectos
+
+| Proyecto | Carpeta | Qué es |
+| --- | --- | --- |
+| **Arvox Turnos** | `C:\Users\santi\Documents\app-turnos` | Turnos online para profesionales y consultorios: los clientes reservan solos desde un link y la profesional confirma por WhatsApp. En `turnos.arvoxlabs.com.ar`. Prueba piloto con una nutricionista (desde el 20/11/2026). Un solo desarrollador (Santiago). |
+| **Arvox Gym** | `C:\Users\santi\Documents\gym-system-managment` | Gestión de gimnasios: reservas por turno, planes y clases, caja diaria, planificaciones, rachas y ranking. En uso en BMC Centro de Entrenamiento desde el 11/11/2026 (`app.bmcentrenamiento.com.ar`, marca de BMC). Dos desarrolladores (Santiago y su hermano): cambios por rama y pull request, nunca directo en `main`. |
+| **Página de Arvox Labs** | `C:\Users\santi\Documents\arvoxlabs-web` | Sitio estático en `arvoxlabs.com.ar` (Cloudflare Workers; se publica con cada push a `main`). Manual de marca en `arvoxlabs.com.ar/marca` (`marca/index.html`). |
+
+Cada app tiene su propio `CLAUDE.md` con sus reglas: leelo antes de tocar algo de esa app. Desde esta carpeta, las apps se leen; el código de una app se cambia trabajando en su propia carpeta.
+
+## Lo que hay acá
+
+- `novedades.md`: **la memoria compartida**. Lo que cambia en cada producto, contado como lo ve el usuario, y qué hay que actualizar por eso (página, guías, manuales, contenido). Lo completan las sesiones de cada app; se revisa con `/revisar-novedades`.
+- `logos/`: logos oficiales de Arvox Labs (SVG; positivo, negativo y con fondo transparente). Las copias recortadas al dibujo, en `arvoxlabs-web/img/`.
+- `instagram/`: posts de Instagram de Arvox Labs, uno por carpeta (`NN-tema/`), cada uno con su `post.html` (plantilla que se renderiza a PNG), las imágenes y `texto.md` (texto del post, hashtags, texto alternativo). `instagram/planificacion.md`: el plan de contenido (pendiente de armar).
+
+## Marca
+
+Manual de marca: `arvoxlabs-web/marca/index.html`. En corto: monocromática, carbón `#363636`, gris «LABS» `#616161`, niebla `#F2F2F2` (negativo: niebla y `#A7A7A7` sobre carbón); tipografía Archivo; el color lo ponen los productos (Arvox Turnos `#2A40C9`, Arvox Gym `#111111`). Productos: «Arvox» + una palabra que diga qué hace. Tono: voseo, frases cortas, sin tecnicismos; prometer solo lo que el producto hace hoy.
+
+Arvox Turnos tiene su propia marca provisoria (punto azul): manual en `app-turnos/presentacion/manual-marca.html`. Arvox Gym, dentro de BMC, usa la marca de BMC.
+
+## Contenido
+
+- Instagram de Arvox Labs: imágenes de 1080 × 1350 (feed, 4:5). Post 01 (presentación) listo el 30/11/2026.
+- Contenido compartido con BMC y Arvox Gym: como **Colaboración** de Instagram (el post aparece en los dos perfiles). Todo lo que nombre o muestre a BMC o a sus alumnos se publica con el visto bueno de BMC; nunca datos de alumnos.
+- Nada sobre un cliente (nombre, logo, frase) sin su permiso.
+
+## Reglas
+
+- Lo que se publica afuera (push a GitHub, posts, cambios en la web) lo hace Santiago, salvo que pida otra cosa. Claude prepara y commitea.
+- Antes de cambiar la página o un manual por una novedad, se le muestra a Santiago qué cambia (con capturas si es visual).
+- Secretos nunca en esta carpeta ni en el chat.

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "additionalDirectories": [
+      "../app-turnos",
+      "../gym-system-managment",
+      "../arvoxlabs-web"
+    ]
+  }
+}
