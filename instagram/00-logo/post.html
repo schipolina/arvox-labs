@@ -1,0 +1,24 @@
+<!doctype html>
+<!--
+  Instagram post 00 · Arvox Labs: the logo on its own, as the account's first post. 1080 × 1350 (4:5, feed).
+  Negative vertical imagotype on carbon, with the eyebrow from the brand manual.
+  Logo: cropped copy in the website repo (arvoxlabs-web/img).
+-->
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap">
+<style>
+  html, body { margin: 0; }
+  body { width: 1080px; height: 1350px; overflow: hidden; background: #363636; color: #f2f2f2; font-family: Archivo, sans-serif; position: relative; }
+  .logo { position: absolute; left: 50%; top: 47%; width: 760px; transform: translate(-50%, -50%); display: block; }
+  .eyebrow { position: absolute; left: 0; right: 0; bottom: 140px; display: flex; align-items: center; justify-content: center; gap: 16px;
+             font-size: 30px; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; color: #a7a7a7; }
+  .eyebrow::before { content: ""; width: 16px; height: 16px; border-radius: 50%; background: #f2f2f2; }
+</style>
+</head>
+<body>
+  <img class="logo" src="../../../arvoxlabs-web/img/logo-vertical-negativo.svg" alt="Arvox Labs">
+  <span class="eyebrow">Software desde Tucumán</span>
+</body>
+</html>
