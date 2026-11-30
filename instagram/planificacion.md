@@ -6,7 +6,12 @@ Pendiente de armar con Santiago (decidido el 30/11/2026: primero el post de pres
 
 | N.º | Tema | Carpeta | Estado |
 | --- | --- | --- | --- |
+| 00 | El logo: primera publicación de la cuenta | `00-logo/` | Listo (30/11/2026) |
 | 01 | Presentación: qué hace Arvox Labs | `01-presentacion/` | Listo (versión clara y oscura) |
+
+## Colaboraciones con BMC (en @bmc.entrenamiento, invitando a @arvoxlabs)
+
+Carrusel «La nueva app de BMC» y 5 reels de la app, con «Desarrollada por Arvox Labs» al final. Archivos, copys y plan de publicación en `C:\Users\santi\Documents\bmc-videos` (`GUIA_CONTENIDO.md`). Los videos del entrenador y del administrador van solo en @arvoxlabs (pendientes).
 
 ## Ideas sueltas (de `novedades.md`)
 
