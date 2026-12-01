@@ -263,8 +263,8 @@ s = content(NEXT, 'Cómo seguimos', 'Plazos contados desde el pago de la impleme
 // Week ruler: 10 weeks, one segment per stage
 const WEEK = 11.9 / 10
 const stages = [
-  [1, 4, 'Semanas 1 a 4', 'Implementación', 'Configuramos sedes, trail, planes, precios, roles y su marca. Pasamos sus alumnos de las dos apps a una sola base.', C.accent1],
-  [5, 6, 'Semanas 5 y 6', 'Puesta a punto', 'Arrancan con multisede y CEF Trail. Capacitamos al personal, acompañamos en el mostrador y ajustamos lo que haga falta.', C.accent1],
+  [1, 4, 'Semanas 1 a 4', 'Implementación', 'Configuramos sedes, trail, planes, precios, roles y su marca. Cargamos sus rutinas y ejercicios para que los profes planifiquen desde el primer día.', C.accent1],
+  [5, 6, 'Semanas 5 y 6', 'Puesta a punto', 'Los alumnos se registran solos desde el celular y quedan en su sede o en el trail con el plan que pagan. Capacitamos y ajustamos.', C.accent1],
   [7, 10, 'Semanas 7 a 10', 'Mercado Pago', 'Lo probamos primero en BMC, que ya usa la app todos los días, y lo activamos en CEF para planes y cuotas.', C.accent2],
 ]
 for (let w = 1; w <= 10; w++) {
@@ -277,13 +277,13 @@ stages.forEach(([from, to, , , , color], i) => {
 })
 stages.forEach(([, , when, what, detail, color], i) => {
   const x = 0.7 + i * 4.05
-  s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y: 2.9, w: 3.8, h: 2.45, rectRadius: 0.15, fill: { color: C.text2 }, line: { color: C.accent5, width: 1 } })
+  s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y: 2.9, w: 3.8, h: 2.7, rectRadius: 0.15, fill: { color: C.text2 }, line: { color: C.accent5, width: 1 } })
   s.addText(when.toUpperCase(), { x: x + 0.35, y: 3.15, w: 3.1, h: 0.3, fontSize: 12, bold: true, charSpacing: 2, color, margin: 0, isTextBox: true })
   s.addText(what, { x: x + 0.35, y: 3.5, w: 3.1, h: 0.5, fontSize: 22, bold: true, color: C.background1, margin: 0, isTextBox: true })
   s.addText(detail, { x: x + 0.35, y: 4.1, w: 3.15, h: 1.5, fontSize: 14, color: C.background2, valign: 'top', margin: 0, isTextBox: true })
 })
-s.addText('Para usarla en enero, conviene empezar en diciembre. Soporte directo por WhatsApp.', { x: 0.7, y: 5.75, w: 10.4, h: 0.4, fontSize: 15, color: C.background1, margin: 0, isTextBox: true })
-s.addNotes('Desde el pago de la implementación: semanas 1 a 4, configuración y pase de datos; semanas 5 y 6, arrancan y ajustamos con ellos; semanas 7 a 10, Mercado Pago, que probamos primero en BMC. Son plazos estimados: si hace falta, se corrigen acá antes de la reunión.')
+s.addText('Para usarla en enero, conviene empezar en diciembre. Soporte directo por WhatsApp.', { x: 0.7, y: 5.95, w: 10.4, h: 0.4, fontSize: 15, color: C.background1, margin: 0, isTextBox: true })
+s.addNotes('Desde el pago de la implementación: semanas 1 a 4, configuración y carga de sus rutinas y ejercicios (los alumnos no se pasan: se registran solos); semanas 5 y 6, arrancan y ajustamos con ellos; semanas 7 a 10, Mercado Pago, que probamos primero en BMC. Son plazos estimados: si hace falta, se corrigen acá antes de la reunión.')
 
 s = content(NEXT, 'Inversión', 'Todo incluido: las dos sedes, CEF Trail, Mercado Pago, actualizaciones y soporte.')
 s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: 0.7, y: 2.3, w: 5.6, h: 3.7, rectRadius: 0.15, fill: { color: C.text2 }, line: { color: C.accent1, width: 2 } })
@@ -291,7 +291,7 @@ eyebrow(s, 'CLIENTE FUNDADOR', 1.05, 2.6)
 s.addText('$ 120.000', { x: 1.05, y: 3.05, w: 5.0, h: 1.0, fontSize: 54, bold: true, color: C.accent1, margin: 0, isTextBox: true })
 s.addText('por mes', { x: 1.05, y: 4.05, w: 5.0, h: 0.4, fontSize: 18, color: C.background1, margin: 0, isTextBox: true })
 s.addText('Precio de lista: $ 140.000 por mes. Fijo por 12 meses, con ajuste trimestral por IPC.', { x: 1.05, y: 4.65, w: 4.95, h: 0.9, fontSize: 14, color: C.background2, valign: 'top', margin: 0, isTextBox: true })
-points(s, [['Implementación: $ 200.000', 'Un solo pago: configuración, pase de datos, marca y capacitación'], ['Mientras conviven los dos sistemas', '$ 70.000 por mes, lo mismo que pagan hoy'], ['Hoy pagan $ 70.000', 'Por dos apps separadas, sin trail ni planificaciones']], 6.9, 2.4, 5.7, { gap: 1.15 })
+points(s, [['Implementación: $ 200.000', 'Un solo pago: configuración, sus rutinas, marca y capacitación'], ['Mientras conviven los dos sistemas', '$ 70.000 por mes, lo mismo que pagan hoy'], ['Hoy pagan $ 70.000', 'Por dos apps separadas, sin trail ni planificaciones']], 6.9, 2.4, 5.7, { gap: 1.15 })
 s.addNotes('Si no querés mostrar el precio en la reunión, en Google Slides: clic derecho sobre esta diapositiva → «Omitir diapositiva». Lista $140.000; cliente fundador $120.000 fijo 12 meses con ajuste trimestral por IPC. Implementación $200.000 (es lo primero que se puede regalar si negocian). Mientras conviven los dos sistemas, $70.000.')
 
 s = pres.addSlide({ masterName: 'Portada', sectionTitle: NEXT })
