@@ -8,6 +8,7 @@ Pendiente de armar con Santiago (decidido el 30/11/2026: primero el post de pres
 | --- | --- | --- | --- |
 | 00 | El logo: primera publicación de la cuenta | `00-logo/` | Listo (30/11/2026) |
 | 01 | Presentación: qué hace Arvox Labs | `01-presentacion/` | Listo (versión clara y oscura) |
+| 02 | Historia: nuevo cliente, BMC (Arvox GYM × BMC) | `02-historia-bmc/` | Lista (01/12/2026); falta el visto bueno de BMC |
 
 ## Colaboraciones con BMC (en @bmc.entrenamiento, invitando a @arvoxlabs)
 
