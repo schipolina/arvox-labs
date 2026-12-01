@@ -11,7 +11,7 @@ Pendiente de armar con Santiago (decidido el 30/11/2026: primero el post de pres
 
 ## Colaboraciones con BMC (en @bmc.entrenamiento, invitando a @arvoxlabs)
 
-Carrusel «La nueva app de BMC» y 5 reels de la app, con «Desarrollada por Arvox Labs» al final. Archivos, copys y plan de publicación en `C:\Users\santi\Documents\bmc-videos` (`GUIA_CONTENIDO.md`). Los videos del entrenador y del administrador van solo en @arvoxlabs (pendientes).
+Carrusel «La nueva app de BMC» y 5 reels de la app, con «Desarrollada por Arvox Labs» al final. Archivos, copys y plan de publicación en `C:\Users\santi\Documents\bmc-videos` (`GUIA_CONTENIDO.md`). Los videos del entrenador y del administrador van solo en @arvoxlabs: listos el 30/11/2026, de A1 a A6, en `bmc-videos/renders/arvox/`.
 
 ## Ideas sueltas (de `novedades.md`)
 
