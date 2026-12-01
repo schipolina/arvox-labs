@@ -260,14 +260,14 @@ s.addNotes('Mercado Pago va en la segunda etapa, después de multisede y trail. 
 const NEXT = 'Cómo seguimos'
 pres.addSection({ title: NEXT })
 s = content(NEXT, 'Cómo seguimos', 'Plazos contados desde el pago de la implementación.')
-// Week ruler: 9 weeks, one segment per stage
-const WEEK = 11.9 / 9
+// Week ruler: 10 weeks, one segment per stage
+const WEEK = 11.9 / 10
 const stages = [
-  [1, 3, 'Semanas 1 a 3', 'Implementación', 'Configuramos sedes, trail, planes, precios, roles y su marca. Pasamos sus alumnos de las dos apps a una sola base.', C.accent1],
-  [4, 5, 'Semanas 4 y 5', 'Puesta a punto', 'Arrancan con multisede y CEF Trail. Capacitamos al personal, acompañamos en el mostrador y ajustamos lo que haga falta.', C.accent1],
-  [6, 9, 'Semanas 6 a 9', 'Mercado Pago', 'Lo probamos primero en BMC, que ya usa la app todos los días, y lo activamos en CEF para planes y cuotas.', C.accent2],
+  [1, 4, 'Semanas 1 a 4', 'Implementación', 'Configuramos sedes, trail, planes, precios, roles y su marca. Pasamos sus alumnos de las dos apps a una sola base.', C.accent1],
+  [5, 6, 'Semanas 5 y 6', 'Puesta a punto', 'Arrancan con multisede y CEF Trail. Capacitamos al personal, acompañamos en el mostrador y ajustamos lo que haga falta.', C.accent1],
+  [7, 10, 'Semanas 7 a 10', 'Mercado Pago', 'Lo probamos primero en BMC, que ya usa la app todos los días, y lo activamos en CEF para planes y cuotas.', C.accent2],
 ]
-for (let w = 1; w <= 9; w++) {
+for (let w = 1; w <= 10; w++) {
   s.addText(String(w), { x: 0.7 + (w - 1) * WEEK, y: 2.0, w: WEEK, h: 0.3, fontSize: 11, color: C.background2, align: 'center', margin: 0, isTextBox: true })
 }
 stages.forEach(([from, to, , , , color], i) => {
@@ -283,7 +283,7 @@ stages.forEach(([, , when, what, detail, color], i) => {
   s.addText(detail, { x: x + 0.35, y: 4.1, w: 3.15, h: 1.5, fontSize: 14, color: C.background2, valign: 'top', margin: 0, isTextBox: true })
 })
 s.addText('Para usarla en enero, conviene empezar en diciembre. Soporte directo por WhatsApp.', { x: 0.7, y: 5.75, w: 10.4, h: 0.4, fontSize: 15, color: C.background1, margin: 0, isTextBox: true })
-s.addNotes('Desde el pago de la implementación: semanas 1 a 3, configuración y pase de datos; semanas 4 y 5, arrancan y ajustamos con ellos; semanas 6 a 9, Mercado Pago, que probamos primero en BMC. Son plazos estimados: si hace falta, se corrigen acá antes de la reunión.')
+s.addNotes('Desde el pago de la implementación: semanas 1 a 4, configuración y pase de datos; semanas 5 y 6, arrancan y ajustamos con ellos; semanas 7 a 10, Mercado Pago, que probamos primero en BMC. Son plazos estimados: si hace falta, se corrigen acá antes de la reunión.')
 
 s = content(NEXT, 'Inversión', 'Todo incluido: las dos sedes, CEF Trail, Mercado Pago, actualizaciones y soporte.')
 s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: 0.7, y: 2.3, w: 5.6, h: 3.7, rectRadius: 0.15, fill: { color: C.text2 }, line: { color: C.accent1, width: 2 } })
