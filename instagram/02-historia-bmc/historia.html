@@ -1,7 +1,8 @@
 <!doctype html>
 <!--
   Instagram story 02 · Arvox Labs: new client, BMC Centro de Entrenamiento. 1080 × 1920 (9:16).
-  Three copy options on the same layout: ?v=a (default), ?v=b, ?v=c.
+  Copy options on the same layout: ?v=a (default), ?v=b, ?v=c (Arvox GYM × BMC, chosen),
+  ?v=d (Arvox LABS × BMC with the web address, also kept).
   Content stays between 260 px and 1660 px: Instagram covers the top and bottom with its UI.
   Logos: "Arvox GYM" built from the official negative logo (inlined below): isotype and
   "Arvox" are the file's own paths; "GYM" replaces "LABS" in Archivo 400 at 93 % width,
@@ -33,7 +34,13 @@
   /* Option C: only the logos, bigger */
   .v-c .gym svg { width: 640px; }
   .v-c .bmc { width: 700px; }
-  .v-c p { font-size: 44px; color: #f2f2f2; font-weight: 500; letter-spacing: -0.01em; }
+  .v-c p, .v-d p { font-size: 44px; color: #f2f2f2; font-weight: 500; letter-spacing: -0.01em; }
+  /* Option D: Arvox LABS instead of Arvox GYM, and the web address at the bottom */
+  .v-d .gym svg { width: 640px; }
+  .v-d .bmc { width: 700px; }
+  footer .url { display: none; font-size: 32px; font-weight: 700; letter-spacing: -0.01em; color: #f2f2f2; }
+  .v-d footer small, .v-d footer img { display: none; }
+  .v-d footer .url { display: block; }
 </style>
 </head>
 <body>
@@ -84,12 +91,14 @@
   <footer>
     <small>Desarrollada por</small>
     <img src="../../../arvoxlabs-web/img/logo-horizontal-negativo.svg" alt="Arvox Labs">
+    <span class="url">arvoxlabs.com.ar</span>
   </footer>
   <script>
     const COPY = {
       a: { title: 'Bienvenidos, BMC.', text: 'Arvox Gym ya es la app de BMC Centro de Entrenamiento.' },
       b: { title: 'BMC ya entrena con Arvox Gym.', text: 'Reservas, rutinas y la caja del gimnasio, en una app hecha en Tucumán.' },
       c: { title: '', text: 'Gestión de gimnasios' },
+      d: { title: '', text: 'Gestión de gimnasios' },
     }
     const v = new URLSearchParams(location.search).get('v') || 'a'
     const copy = COPY[v] || COPY.a
@@ -101,6 +110,12 @@
 
     // "GYM" in place of "LABS": same box, Archivo at the cap height of the logo's letters
     document.fonts.load('400 100px Archivo').then(() => {
+      if (v === 'd') {
+        // The official Arvox Labs logo, untouched
+        document.querySelector('.gym').setAttribute('aria-label', 'Arvox Labs')
+        document.body.dataset.ready = '1'
+        return
+      }
       const logo = document.querySelector('.gym svg')
       const labs = logo.querySelector('g[transform^="matrix(0.857383"]')
       // LABS's box in the logo's own units (its groups scale width and height differently)
