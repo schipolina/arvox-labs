@@ -1,0 +1,10 @@
+import { BASE, open } from './capture.mjs'
+const { browser, login, shot } = await open('probe')
+const d = await login('admin@example.com', false)
+await d.goto(BASE + '/cash'); await shot(d, 'cash')
+console.log((await d.locator('main').innerText()).replace(/\n+/g,' | ').slice(0,400))
+const p = await login('video018@example.com', true)
+await p.goto(BASE + '/home'); await shot(p, 'home-full', { full: true })
+await p.goto(BASE + '/my-plan'); await shot(p, 'plan', { full: true })
+await p.goto(BASE + '/ranking'); await shot(p, 'ranking')
+await browser.close()
