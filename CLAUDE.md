@@ -20,6 +20,8 @@ Cada app tiene su propio `CLAUDE.md` con sus reglas: leelo antes de tocar algo d
 
 ## Marca
 
+Código compartido entre las apps: **`arvox_mercadopago`** (cobros con Mercado Pago), hoy en `app-turnos/backend/arvox_mercadopago/` con su `README.md`. Para Arvox Gym (Mercado Pago prometido a CEF) se suma con un handler propio («plan comprado») en vez de programarlo de cero; cuando lo use la segunda app, pasa a su propio repositorio.
+
 Manual de marca: `arvoxlabs-web/marca/index.html`. En corto: monocromática, carbón `#363636`, gris «LABS» `#616161`, niebla `#F2F2F2` (negativo: niebla y `#A7A7A7` sobre carbón); tipografía Archivo; el color lo ponen los productos (Arvox Turnos `#2A40C9`, Arvox Gym `#111111`). Productos: «Arvox» + una palabra que diga qué hace. Tono: voseo, frases cortas, sin tecnicismos; prometer solo lo que el producto hace hoy.
 
 Arvox Turnos tiene su propia marca provisoria (punto azul): manual en `app-turnos/presentacion/manual-marca.html`. Pendiente (01/12/2026): pasa al manual de marca de Arvox Labs, con un logo de Arvox Turnos levemente distinto, en preparación. Arvox Gym, dentro de BMC, usa la marca de BMC.
