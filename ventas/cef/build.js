@@ -200,12 +200,48 @@ phone(s, 'x-trail-due', 3.4, 2.0, 4.6, 'Corredor en días de gracia, con botón 
 points(s, [['Cuota que vence el 10', 'Al día, en gracia o a pagar'], ['Días de gracia', 'Sigue con acceso unos días después del vencimiento'], ['Gimnasio + trail', 'Planes combinados en un solo pago'], ['El plan de carreras', 'Sigue en TrainingPeaks, como hoy']], 6.3, 2.2, 6.3, { color: C.accent2, gap: 1.05 })
 s.addNotes('El trail no tiene reservas: es una cuota mensual. La app muestra si el corredor está al día, en gracia o tiene que pagar, y la paga desde el celular. La planificación de carreras sigue en TrainingPeaks.')
 
-s = content(NEW, 'Cada sede, su caja; ustedes, todo junto', 'Ingresos por unidad y liquidación mensual entre socios.', false)
-laptop(s, 'y-dashboard-units', 0.6, 2.1, 5.85, 'Dashboard con ingresos por unidad')
-laptop(s, 'y-settlement', 6.85, 2.1, 5.85, 'Liquidación del mes por unidad y entre socios')
-caption(s, 'Todo CEF o una sede, con un click', 0.6, 6.0, 5.85)
-caption(s, 'Liquidación: cada unidad confirma su parte', 6.85, 6.0, 5.85)
-s.addNotes('Cada sede y el trail tienen su caja. El dashboard muestra todo CEF junto o una unidad. A fin de mes, la liquidación reparte el resultado entre unidades y socios; el mes se cierra cuando confirman todas.')
+s = content(NEW, 'Cada socio ve lo suyo', 'Mismo dashboard: cada uno ve las unidades donde es socio.', false)
+laptop(s, 'y-dashboard-units', 0.6, 2.1, 5.85, 'Dashboard del socio A con las tres unidades')
+laptop(s, 'y-dashboard-b', 6.85, 2.1, 5.85, 'Dashboard del socio B con Yerba Buena y CEF Trail')
+caption(s, 'Socio A: Barrio Norte, Yerba Buena y CEF Trail', 0.6, 6.0, 5.85)
+caption(s, 'Socio B: solo Yerba Buena y CEF Trail', 6.85, 6.0, 5.85)
+s.addNotes('El socio A es socio de todo CEF: ve las tres unidades juntas o una por una. El socio B es socio de Yerba Buena y del trail: ve solo esas dos, con sus números, su caja y sus alumnos. Barrio Norte no le aparece.')
+
+s = content(NEW, 'Roles: cada uno ve lo de sus unidades', 'Los permisos se dan por sede o por el trail; una persona puede tener varios.', false)
+const roles = [
+  ['Socio', 'Todo lo de sus unidades: caja, planes y precios, turnos, alumnos, dashboard y liquidación.'],
+  ['Mostrador', 'En su sede: abre y cierra la caja, vende planes, reserva por los alumnos y los da de alta. Sin precios ni liquidación.'],
+  ['Entrenador', 'En su sede o en el trail: turnos y anotados, fichas y planificaciones de sus alumnos.'],
+  ['Alumno', 'Sus reservas, su plan, su rutina y su cuota.'],
+]
+roles.forEach(([r, d], i) => {
+  const y = 2.15 + i * 1.12
+  s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: 0.7, y, w: 6.0, h: 0.98, rectRadius: 0.12, fill: { color: C.text2 }, line: { color: C.accent5, width: 1 } })
+  s.addText(r, { x: 0.95, y, w: 1.55, h: 0.98, fontSize: 17, bold: true, color: C.accent1, valign: 'middle', margin: 0, isTextBox: true })
+  s.addText(d, { x: 2.5, y, w: 4.05, h: 0.98, fontSize: 13, color: C.background1, valign: 'middle', margin: 0, isTextBox: true })
+})
+const yes = { text: '●', options: { color: THEME.colors.accent1, align: 'center', fontSize: 16 } }
+const yesT = { text: '●', options: { color: THEME.colors.accent2, align: 'center', fontSize: 16 } }
+const no = { text: '—', options: { color: THEME.colors.accent4, align: 'center', fontSize: 14 } }
+const head = (t, color = THEME.colors.lt2) => ({ text: t, options: { bold: true, color, fontSize: 13, align: 'center' } })
+const who = (t) => ({ text: t, options: { bold: true, color: THEME.colors.lt1, fontSize: 14 } })
+s.addTable(
+  [
+    [{ text: '', options: {} }, head('Barrio Norte'), head('Yerba Buena'), head('CEF Trail', THEME.colors.accent2)],
+    [who('Socio A'), yes, yes, yesT],
+    [who('Socio B'), no, yes, yesT],
+    [who('Mostrador de Yerba Buena'), no, yes, no],
+    [who('Profe del trail'), no, no, yesT],
+  ],
+  { x: 7.1, y: 2.15, w: 5.55, colW: [2.25, 1.1, 1.1, 1.1], rowH: 0.72, valign: 'middle', fontFace: 'Archivo', fill: { color: THEME.colors.dk1 }, border: { type: 'solid', pt: 0.75, color: THEME.colors.accent5 }, margin: 0.08 },
+)
+s.addText('Ejemplo: quién ve qué', { x: 7.1, y: 5.85, w: 5.55, h: 0.35, fontSize: 13, color: C.background2, margin: 0, isTextBox: true })
+s.addNotes('Los roles se dan por unidad. Socio: administra sus unidades y ve su liquidación. Mostrador: opera la caja y los alumnos de su sede, sin tocar precios ni ver la liquidación. Entrenador: turnos y planificaciones de su unidad. Una persona puede tener varios roles; por ejemplo, socio de Yerba Buena y profe del trail, y los permisos se suman.')
+
+s = content(NEW, 'Liquidación del mes, sin planillas', 'Cada unidad con su caja; a fin de mes, el reparto entre socios.', false)
+laptop(s, 'y-settlement', 0.6, 2.05, 7.6, 'Liquidación del mes por unidad y entre socios')
+points(s, [['Por unidad', 'Cobrado, gastos y resultado de cada una'], ['Reparto entre socios', 'Según el porcentaje de cada uno en cada unidad'], ['Cierre del mes', 'Cuando confirman todas las unidades'], ['Cada socio ve su parte', 'Solo de las unidades donde es socio']], 8.75, 2.35, 3.9, { gap: 1.05 })
+s.addNotes('Hoy las cuentas entre socios se hacen a mano con planillas separadas. La liquidación toma lo cobrado y gastado de cada unidad, reparte el resultado entre los socios según su porcentaje, y el mes se cierra cuando cada unidad confirma su parte.')
 
 s = content(NEW, 'Con la marca de CEF', 'Sus alumnos ven CEF, no Arvox: su logo, sus colores y su dirección web.', false)
 phone(s, 'm-home', 0.9, 2.0, 4.6, 'La app con la marca de CEF')
