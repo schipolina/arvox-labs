@@ -19,17 +19,18 @@ Solo lo que nota el usuario (una funcionalidad, un cambio de pantalla, una regla
 - Fecha: 02/12/2026
 - Arvox Turnos (`app-turnos`, rama `main`): hasta `40c87e0`
 - Arvox Gym (`gym-system-managment`, rama `main`): hasta `c1d6c93`
-- Página (`arvoxlabs-web`, rama `main`): hasta `7bfdacd`
+- Página (`arvoxlabs-web`, rama `main`): hasta `8753463`
 
 ## Pendientes de revisar
+
+## Revisadas
 
 ### 02/12/2026 · Arvox Gym · Versión 1.0: BMC la usa con todos sus alumnos
 - **Qué cambió (como lo ve el usuario):** desde el 23/11/2026 todos los alumnos de BMC reservan sus turnos por la app y ya no por la forma anterior. El 1/12/2026 se cerró la versión 1.0, después de tres semanas de piloto: reservas, planes y clases, caja, planificaciones, ranking y rachas, todo en uso diario.
 - **Para contenido:** sí. «Un gimnasio entero ya funciona con Arvox Gym», con el visto bueno de BMC, como la historia 02. También sirve para la presentación a CEF.
 - **Actualizar:** página de Arvox Labs (que Arvox Gym está en uso en un gimnasio, si todavía no lo dice) y presentación de CEF (la diapositiva «En uso todos los días en BMC» ya lo dice).
 - **Referencia:** tag `v1.0.0` y PR #42 (`af9c12f`)
-
-## Revisadas
+- **Revisado el 02/12/2026:** página de Arvox Labs (`8753463`: etiqueta «Ya lo usa todos los días un gimnasio de Tucumán», sin nombrar a BMC); la historia y el carrusel en Colaboración con BMC ya están publicados, y BMC dio el visto bueno para usar su nombre (anotado en `instagram/planificacion.md`).
 
 ### 02/12/2026 · Arvox Gym · «Mi entrenamiento» en el iPhone
 - **Qué cambió (como lo ve el usuario):** con rutinas completadas, la página ya no se ensancha ni deja la barra de abajo fuera de la pantalla en el iPhone.

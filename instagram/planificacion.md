@@ -8,7 +8,8 @@ Pendiente de armar con Santiago (decidido el 30/11/2026: primero el post de pres
 | --- | --- | --- | --- |
 | 00 | El logo: primera publicación de la cuenta | `00-logo/` | Listo (30/11/2026) |
 | 01 | Presentación: qué hace Arvox Labs | `01-presentacion/` | Listo (versión clara y oscura) |
-| 02 | Historia: nuevo cliente, BMC (Arvox GYM × BMC) | `02-historia-bmc/` | Lista (01/12/2026); falta el visto bueno de BMC |
+| 02 | Historia: nuevo cliente, BMC (Arvox GYM × BMC) | `02-historia-bmc/` | Publicada en Colaboración con BMC |
+| — | Carrusel «La nueva app de BMC», en Colaboración (@bmc.entrenamiento × @arvoxlabs) | `bmc-videos` | Publicado (02/12/2026) |
 
 ## Colaboraciones con BMC (en @bmc.entrenamiento, invitando a @arvoxlabs)
 
@@ -25,7 +26,7 @@ Armado el 2/12/2026. La cuenta le habla a **dueños de gimnasios y de negocios**
 - Sin feriados (el martes 8/12 queda afuera).
 - Mientras el perfil no tenga link, la dirección va escrita en la bio.
 - Los videos del personal (A1 a A6) están en `C:\Users\santi\Documents\bmc-videos\renders\arvox\`.
-- En TikTok no hay colaboración: a BMC se lo nombra en el texto. Para nombrar a BMC, y para los reels del alumno, hace falta el mismo visto bueno que la historia 02.
+- En TikTok no hay colaboración: a BMC se lo nombra en el texto. BMC dio el visto bueno para usar su nombre (02/12/2026).
 
 **Perfil:** el logo y la bio:
 ```
@@ -116,11 +117,11 @@ Así reservan sus turnos los alumnos de BMC 📲 Desde el celular, sin mensajes 
 Arvox Gym · arvoxlabs.com.ar
 #ArvoxGym #SoftwareParaGimnasios #Gimnasios #Tucumán
 ```
-Con ellos son unas 3 publicaciones por semana. Si es mucho, quedan para enero. Hace falta el visto bueno de BMC.
+Con ellos son unas 3 publicaciones por semana. Si es mucho, quedan para enero. El nombre de BMC se puede usar (visto bueno del 02/12/2026).
 
 ## Ideas sueltas (de `novedades.md`)
 
-- Contenido compartido con BMC y Arvox Gym, como Colaboración de Instagram (con el visto bueno de BMC).
+- Contenido compartido con BMC y Arvox Gym, como Colaboración de Instagram: hechos la historia 02 y el carrusel «La nueva app de BMC» (02/12/2026).
 - Arvox Gym: «Compartir foto» con plantillas y stickers de racha (con permiso del alumno que aparezca).
 - Arvox Turnos: cómo reserva un cliente en tres pasos; la seña por transferencia; Google Calendar.
 - Arvox Turnos: «¿Sabés cuánto facturaste este mes?», con una captura del Resumen del negocio de ejemplo (nunca con números de una clienta real). No necesita permiso.
