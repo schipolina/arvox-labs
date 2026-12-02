@@ -23,6 +23,12 @@ Solo lo que nota el usuario (una funcionalidad, un cambio de pantalla, una regla
 
 ## Pendientes de revisar
 
+### 02/12/2026 · Arvox Gym · Versión 1.0: BMC la usa con todos sus alumnos
+- **Qué cambió (como lo ve el usuario):** desde el 23/11/2026 todos los alumnos de BMC reservan sus turnos por la app y ya no por la forma anterior. El 1/12/2026 se cerró la versión 1.0, después de tres semanas de piloto: reservas, planes y clases, caja, planificaciones, ranking y rachas, todo en uso diario.
+- **Para contenido:** sí. «Un gimnasio entero ya funciona con Arvox Gym», con el visto bueno de BMC, como la historia 02. También sirve para la presentación a CEF.
+- **Actualizar:** página de Arvox Labs (que Arvox Gym está en uso en un gimnasio, si todavía no lo dice) y presentación de CEF (la diapositiva «En uso todos los días en BMC» ya lo dice).
+- **Referencia:** tag `v1.0.0` y PR #42 (`af9c12f`)
+
 ## Revisadas
 
 ### 02/12/2026 · Arvox Gym · «Mi entrenamiento» en el iPhone
