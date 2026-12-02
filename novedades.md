@@ -16,16 +16,34 @@ Solo lo que nota el usuario (una funcionalidad, un cambio de pantalla, una regla
 
 ## Última revisión
 
-- Fecha: 30/11/2026
-- Arvox Turnos (`app-turnos`, rama `main`): hasta `fc5a5ff`
-- Arvox Gym (`gym-system-managment`, rama `main`): hasta `da6124e`
-- Página (`arvoxlabs-web`, rama `main`): hasta `101f489`
+- Fecha: 02/12/2026
+- Arvox Turnos (`app-turnos`, rama `main`): hasta `40c87e0`
+- Arvox Gym (`gym-system-managment`, rama `main`): hasta `c1d6c93`
+- Página (`arvoxlabs-web`, rama `main`): hasta `7bfdacd`
 
 ## Pendientes de revisar
 
-_(Ninguna.)_
-
 ## Revisadas
+
+### 02/12/2026 · Arvox Gym · «Mi entrenamiento» en el iPhone
+- **Qué cambió (como lo ve el usuario):** con rutinas completadas, la página ya no se ensancha ni deja la barra de abajo fuera de la pantalla en el iPhone.
+- **Para contenido:** no (es un arreglo).
+- **Actualizar:** nada.
+- **Referencia:** `c64e5b9`
+
+### 02/12/2026 · Arvox Turnos · Seña con Mercado Pago
+- **Qué cambió (como lo ve el usuario):** la profesional puede conectar su cuenta de Mercado Pago (Configuración → Seña) y sus clientes pagan la seña desde el link del turno; el turno se confirma solo y la plata entra directo en su cuenta. Se habilita negocio por negocio desde el panel de administración; probada en producción con un pago real. La guía explica dónde elige la profesional el plazo en que le llega la plata.
+- **Para contenido:** sí, cuando haya un negocio real usándola: «Tus clientes pagan la seña y el turno se confirma solo».
+- **Actualizar:** página de Arvox Labs y presentación de Arvox Turnos (sumar el cobro de señas con Mercado Pago); la guía ya está actualizada.
+- **Referencia:** `c04ae8c` … `43024eb`
+- **Revisado el 02/12/2026:** página de Arvox Labs (`7bfdacd`: seña también con Mercado Pago y resumen del mes), presentación de Arvox Turnos (`40c87e0`, publicada de nuevo) e ideas en `instagram/planificacion.md`; la guía ya estaba al día.
+
+### 01/12/2026 · Arvox Turnos · «Resumen»: cómo viene el negocio
+- **Qué cambió (como lo ve el usuario):** sección nueva en el menú con los ingresos estimados, turnos atendidos, clientes nuevos y que volvieron, servicios más vendidos, turnos perdidos y cuántos reservaron solos por el link, por mes (con comparación con el mes anterior) o desde el principio. La dueña ve cada profesional; cada profesional ve lo suyo. Funciona en el celular y en la computadora.
+- **Para contenido:** sí: «¿Sabés cuánto facturaste este mes?», con una captura del negocio de ejemplo (nunca con números de una clienta real).
+- **Actualizar:** página de Arvox Labs (sumar «resumen del mes» a lo que hace Arvox Turnos) y presentación de Arvox Turnos; la guía ya está actualizada.
+- **Referencia:** `67c4b92`
+- **Revisado el 02/12/2026:** página de Arvox Labs (`7bfdacd`: seña también con Mercado Pago y resumen del mes), presentación de Arvox Turnos (`40c87e0`, publicada de nuevo) e ideas en `instagram/planificacion.md`; la guía ya estaba al día.
 
 ### 30/11/2026 · Arvox Labs · Página web y manual de marca publicados
 - **Qué cambió:** `arvoxlabs.com.ar` en línea, con los dos productos, cómo trabajamos, nosotros y contacto; manual de marca en `/marca`; imagen para compartir.

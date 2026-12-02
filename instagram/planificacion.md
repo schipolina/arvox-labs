@@ -123,3 +123,5 @@ Con ellos son unas 3 publicaciones por semana. Si es mucho, quedan para enero. H
 - Contenido compartido con BMC y Arvox Gym, como Colaboración de Instagram (con el visto bueno de BMC).
 - Arvox Gym: «Compartir foto» con plantillas y stickers de racha (con permiso del alumno que aparezca).
 - Arvox Turnos: cómo reserva un cliente en tres pasos; la seña por transferencia; Google Calendar.
+- Arvox Turnos: «¿Sabés cuánto facturaste este mes?», con una captura del Resumen del negocio de ejemplo (nunca con números de una clienta real). No necesita permiso.
+- Arvox Turnos: «Tus clientes pagan la seña y el turno se confirma solo» (Mercado Pago), cuando un negocio real la use; si se muestra su caso, con su permiso.
