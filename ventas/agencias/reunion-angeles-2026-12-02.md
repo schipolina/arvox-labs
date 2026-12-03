@@ -39,6 +39,6 @@ Avisó que es diciembre, pero quiere arrancar igual. Tiene clientes para las dos
 ## Decisiones pendientes (de Santiago)
 
 - [x] Comisión: **20%** del abono y de la implementación (03/12/2026). Falta el plazo.
-- [ ] Precio de Arvox Turnos (la página dice «Abono mensual» sin número).
+- [x] Precio de Arvox Turnos (03/12/2026): **$18.000 por mes** el Completo y **$25.000** con recordatorios automáticos (cuando estén). Kit en `kit-agencia-arvox-turnos.md`.
 - [ ] Demo que la agencia pueda mostrar sola: hoy la demo de Gym corre en la compu de Santiago (`demo-arvox-gym.md`). **Pendiente** (03/12/2026): hacer una demo online.
 - [ ] Respuesta sobre las cabañas.

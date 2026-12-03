@@ -1,0 +1,60 @@
+# Kit para agencias: Arvox Turnos
+
+Lo que se le manda a una agencia que vende Arvox Turnos a comisión. Precio decidido el 03/12/2026. Ver también `kit-agencia-arvox-gym.md` (mismo esquema de comisión) y `reunion-angeles-2026-12-02.md`.
+
+## Para quién es
+
+Profesionales que atienden solos o con poco personal y hoy dan turnos por WhatsApp: nutrición, kinesiología, odontología, psicología, estética, uñas, depilación, peluquería y barbería, entrenamiento personal, clases particulares. **No** para clínicas con secretaria ni para reservas por noche (cabañas, alojamientos: eso es desarrollo a medida).
+
+## Qué se le manda
+
+| Material | Dónde | Para qué |
+| --- | --- | --- |
+| Página de presentación | `app-turnos/presentacion/presentacion.html` (publicada como artifact) | El link para el primer contacto: tiene un ejemplo para tocar (masajes, nutrición, barbería) |
+| Guía de uso | `turnos.arvoxlabs.com.ar/guia` | Para quien ya se interesó y quiere ver cómo se usa |
+| Este documento | Resumido en un mensaje (abajo) | Precio, comisión y qué no prometer |
+
+Pendiente: un PDF de venta de Turnos (como el de Gym) y una cuenta demo con link.
+
+## Precio (decidido el 03/12/2026)
+
+| Plan | Precio | Qué incluye |
+| --- | --- | --- |
+| Gratis | $0 | Con límite de turnos por mes. Link de turnos con su estilo, agenda, confirmar y recordar por WhatsApp con un toque, avisos, bloqueos, clientes, seña por transferencia, Google Calendar |
+| Completo | **$18.000 por mes** | Todo lo del gratis, con turnos ilimitados y seña con Mercado Pago |
+| Con recordatorios automáticos | **$25.000 por mes** | El Completo + recordatorios que se mandan solos por WhatsApp con botones «Confirmo» y «No puedo ir». **Próximamente: no se vende hasta que funcione** |
+
+Sin costo de implementación. Las profesionales de la prueba piloto tienen precio especial (prometido en la página).
+
+Referencia de mercado (03/12/2026): AgendaPro arranca en $13.900 por mes con recordatorios automáticos incluidos. Nuestro diferencial: la página con la marca de la profesional, sin que el cliente cree cuenta, y la confirmación desde su propio WhatsApp.
+
+Antes de lanzar el plan de $25.000: calcular cuánto cuesta cada mensaje automático de WhatsApp (lo cobra Meta) con una profesional de muchos turnos.
+
+## Comisión
+
+**20% de cada mes que la profesional paga**, mientras siga siendo cliente: $3.600 por mes en el Completo y $5.000 con recordatorios. Mismas reglas que en Gym (registro del cliente a nombre de la agencia por 60 días, pago dentro de los 10 días del mes siguiente). El plazo, igual que en Gym, está sin decidir.
+
+## Cómo se reparte el trabajo
+
+A diferencia de Gym, Turnos se puede vender sin demo en vivo: la página tiene el ejemplo para tocar. La agencia manda el link y, si la profesional se interesa, le pasa el contacto a Santiago, que arma su página con ella (en la prueba piloto, gratis y juntos).
+
+## Qué no prometer
+
+- Los recordatorios automáticos ni el plan de $25.000: «Próximamente», sin fecha.
+- Reservas por noche ni varias sucursales.
+- App en la tienda: es una página que se instala en el celular.
+
+## Mensaje para mandarle a la agencia
+
+```
+¡Hola Ángeles! Te paso lo de Arvox Turnos:
+
+• Página con un ejemplo para tocar: [link de la presentación]
+• Es para profesionales que atienden solos y hoy dan turnos por WhatsApp (nutri, kine, estética, uñas, barberías…)
+
+Precio: plan gratis para empezar (con límite de turnos) y el Completo a $18.000 por mes, con turnos ilimitados y seña con Mercado Pago. Cuando estén los recordatorios automáticos por WhatsApp, ese plan va a $25.000.
+
+Comisión: la misma que en Gym, 20% de cada mes que paga la profesional.
+
+Si alguien se interesa, me pasás el contacto y armamos su página juntos.
+```
