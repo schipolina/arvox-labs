@@ -26,6 +26,7 @@ Mostrale a Santiago, en una lista corta:
 - **Novedades**: una línea por cada una, como la vería el usuario.
 - **Página de Arvox Labs** (`../arvoxlabs-web/index.html`): qué texto cambiaría y por qué. Prometer solo lo que el producto hace hoy.
 - **Guías y manuales**: la guía de Arvox Turnos (`../app-turnos/frontend/src/features/guide/`), los manuales de marca, la presentación de Arvox Turnos; solo si algo dejó de ser cierto o falta.
+- **Materiales de venta** (`ventas/`): la guía de comunicación de Arvox Gym, su presentación y la guía de la demo, según la tabla «Mantenimiento» de `ventas/guia-comunicacion-arvox-gym.md`. Revisar siempre: algo que pasó de «Próximamente» a «Ya funciona», pantallas que cambiaron, precios o decisiones nuevas.
 - **Contenido**: ideas de post para `instagram/planificacion.md`, marcando las que necesitan permiso de un cliente (BMC, sus alumnos, la nutricionista).
 
 No cambies nada todavía. Preguntá qué aplicar.
@@ -34,6 +35,7 @@ No cambies nada todavía. Preguntá qué aplicar.
 
 - Cambios en la página o en un manual: hacelos, mirá el resultado en tamaño de celular (capturas) y commitealos en su repositorio, en español. El push lo hace Santiago.
 - Cambios en el código de una app (por ejemplo, la guía de Arvox Turnos): solo si Santiago lo pide; seguí las reglas del `CLAUDE.md` de esa app (en Arvox Gym, en una rama aparte, nunca en `main`).
+- Materiales de venta: actualizalos (regenerá la presentación si cambian pantallas o textos), cambiá la fecha de «Última actualización» de la guía y avisale a Santiago que suba la presentación de nuevo a Google Slides.
 - Ideas de contenido: agregalas a `instagram/planificacion.md`.
 
 ## 4. Cerrar la revisión

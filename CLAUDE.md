@@ -18,6 +18,8 @@ Cada app tiene su propio `CLAUDE.md` con sus reglas: leelo antes de tocar algo d
 - `logos/`: logos oficiales de Arvox Labs (SVG; positivo, negativo y con fondo transparente). Las copias recortadas al dibujo, en `arvoxlabs-web/img/`.
 - `instagram/`: posts de Instagram de Arvox Labs, uno por carpeta (`NN-tema/`), cada uno con su `post.html` (plantilla que se renderiza a PNG), las imágenes y `texto.md` (texto del post, hashtags, texto alternativo). `instagram/planificacion.md`: el plan de contenido (pendiente de armar).
 
+- `ventas/`: lo que se usa para vender. `guia-comunicacion-arvox-gym.md` (mensajes, videos, presentación, precio y preguntas frecuentes de Arvox Gym), `demo-arvox-gym.md`, la presentación general (`arvox-gym/`) y la de CEF (`cef/`). **Se mantienen al día siempre**: cuando cambia la app, el precio o una decisión de negocio, se actualizan la guía, la presentación y la demo (la tabla «Mantenimiento» de la guía dice qué tocar). Lo mismo con la página de Arvox Gym cuando exista.
+
 ## Marca
 
 Código compartido entre las apps: **`arvox_mercadopago`** (cobros con Mercado Pago), hoy en `app-turnos/backend/arvox_mercadopago/` con su `README.md`. Para Arvox Gym (Mercado Pago prometido a CEF) se suma con un handler propio («plan comprado») en vez de programarlo de cero; cuando lo use la segunda app, pasa a su propio repositorio.
