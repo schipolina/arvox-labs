@@ -20,6 +20,8 @@ Cada app tiene su propio `CLAUDE.md` con sus reglas: leelo antes de tocar algo d
 
 - `ventas/`: lo que se usa para vender. `guia-comunicacion-arvox-gym.md` (mensajes, videos, presentación, precio y preguntas frecuentes de Arvox Gym), `demo-arvox-gym.md`, la presentación general (`arvox-gym/`) y la de CEF (`cef/`). `arvox-turnos/`: el PDF de venta de Arvox Turnos (`Arvox-Turnos.pdf`, desde `arvox-turnos-ventas.html` con `python render.py`; con el manual de marca de Arvox Labs y el azul de Turnos hasta que Turnos tenga su manual; actualizarlo si cambian la app, los planes o el precio). `agencias/`: venta a través de agencias a comisión (reunión con Ángeles del 02/12/2026, kits para agencias de Arvox Gym (con su PDF) y de Arvox Turnos, exportado de la presentación general). **Se mantienen al día siempre**: cuando cambia la app, el precio o una decisión de negocio, se actualizan la guía, la presentación y la demo (la tabla «Mantenimiento» de la guía dice qué tocar). Lo mismo con la página de Arvox Gym cuando exista.
 
+- `ideas/`: productos posibles, todavía sin código. `idea_hospedajes.md`: reservas para complejos de cabañas y alquileres temporarios (03/12/2026: producto aparte, para más adelante; primero validar con 3 a 5 complejos).
+
 ## Marca
 
 Código compartido entre las apps: **`arvox_mercadopago`** (cobros con Mercado Pago), hoy en `app-turnos/backend/arvox_mercadopago/` con su `README.md`. Para Arvox Gym (Mercado Pago prometido a CEF) se suma con un handler propio («plan comprado») en vez de programarlo de cero; cuando lo use la segunda app, pasa a su propio repositorio.
