@@ -3,125 +3,123 @@
 <head>
 <meta charset="utf-8">
 <title>Arvox Turnos · Presentación</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=Caveat:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap">
 <style>
-/* PDF de venta de Arvox Turnos. Misma marca provisoria que la landing (presentacion.html):
-   papel de agenda, birome azul #2A40C9, un resaltador amarillo. Páginas de 1280 × 720 (16:9).
-   Se exporta con: python render.py (Chrome headless). Capturas: app-turnos/frontend/public/img/guia/ */
+/* PDF de venta de Arvox Turnos, con el manual de marca de Arvox Labs (arvoxlabs-web/marca)
+   hasta que Arvox Turnos tenga el suyo: Archivo, niebla #F2F2F2, carbón #363636, gris #616161,
+   y el azul de Arvox Turnos #2A40C9 como en su tarjeta de arvoxlabs.com.ar.
+   Páginas de 1280 × 720 (16:9). Se exporta con: python render.py */
 @page { size: 1280px 720px; margin: 0; }
 :root {
-  --paper: #f4f5f8; --sheet: #ffffff; --ink: #1a1f33; --muted: #565d75; --line: #d8dce7; --rule: #e3e7f0;
-  --blue: #2a40c9; --blue-soft: #e5e9ff; --hl: #ffe24d; --chat: #ece6dc; --out: #dcf3dc; --red: #c94a4a;
-  --display: "Bricolage Grotesque", system-ui, sans-serif; --body: "Instrument Sans", system-ui, sans-serif; --hand: "Caveat", cursive;
+  --bg: #f2f2f2; --surface: #ffffff; --ink: #363636; --ink-strong: #1f1f1f; --muted: #616161; --line: #dcdcdc;
+  --blue: #2a40c9; --tint: #e5e9ff; --on-blue-muted: rgb(255 255 255 / 78%);
+  --font: "Archivo", "Segoe UI", system-ui, sans-serif; --radius: 22px;
 }
 * { box-sizing: border-box; margin: 0; }
 html, body { background: #888; }
-body { font: 20px/1.45 var(--body); color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-.slide { width: 1280px; height: 720px; background: var(--paper); position: relative; overflow: hidden; padding: 64px 72px; page-break-after: always; break-after: page; display: flex; flex-direction: column; }
-.slide.center { justify-content: center; padding-bottom: 90px; }
-.slide.center .steps .step p { font-size: 21px; }
+body { font: 400 20px/1.5 var(--font); color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.slide { width: 1280px; height: 720px; background: var(--bg); position: relative; overflow: hidden; padding: 64px 80px 96px; page-break-after: always; break-after: page; display: flex; flex-direction: column; }
 .slide:last-child { page-break-after: auto; break-after: auto; }
-.foot { position: absolute; left: 72px; right: 72px; bottom: 28px; display: flex; justify-content: space-between; font-size: 14px; color: var(--muted); }
-.brand { display: inline-flex; align-items: center; gap: 8px; font: 800 17px var(--display); color: var(--ink); }
-.brand::before { content: ""; width: 11px; height: 11px; border-radius: 50%; background: var(--blue); }
-h1, h2, h3 { font-family: var(--display); line-height: 1.06; letter-spacing: -0.015em; }
-h1 { font-size: 60px; font-weight: 800; letter-spacing: -0.025em; }
-h2 { font-size: 44px; font-weight: 700; }
-h3 { font-size: 23px; font-weight: 700; }
-.eyebrow { font-size: 15px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--blue); margin-bottom: 14px; }
-.lead { font-size: 22px; color: var(--muted); margin-top: 18px; max-width: 30em; }
+.slide.center { justify-content: center; }
+.slide.blue { background: var(--blue); color: #fff; }
+.foot { position: absolute; left: 80px; right: 80px; bottom: 34px; display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: var(--muted); }
+.foot img { height: 20px; display: block; }
+.blue .foot { color: var(--on-blue-muted); }
+
+h1, h2, h3 { color: var(--ink-strong); line-height: 1.08; letter-spacing: -0.03em; }
+.blue h1, .blue h2, .blue h3 { color: #fff; }
+h1 { font-size: 58px; font-weight: 800; }
+h2 { font-size: 42px; font-weight: 800; }
+h3 { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; }
+.eyebrow { display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
+.eyebrow::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--blue); }
+.lead { font-size: 21px; color: var(--muted); margin-top: 18px; max-width: 30em; }
+.blue .lead { color: var(--on-blue-muted); }
 .muted { color: var(--muted); }
-.hl { background: linear-gradient(transparent 58%, var(--hl) 58%, var(--hl) 92%, transparent 92%); padding: 0 0.06em; }
-.soon { display: inline-block; font: 600 13px var(--body); color: var(--blue); background: var(--blue-soft); padding: 3px 9px; border-radius: 7px; vertical-align: middle; letter-spacing: 0; }
+.dot-logo { display: inline-flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: -0.02em; font-size: 30px; }
+.dot-logo::before { content: ""; width: 18px; height: 18px; border-radius: 50%; background: currentColor; }
+.soon { display: inline-block; font: 500 13px var(--font); color: var(--blue); background: var(--tint); padding: 3px 10px; border-radius: 999px; vertical-align: middle; letter-spacing: 0; text-transform: none; }
 
-.phone { width: 214px; border-radius: 30px; padding: 8px; background: #0d0f15; box-shadow: 0 24px 44px -26px rgba(10,15,40,.6); flex: none; }
-.phone img { display: block; width: 100%; border-radius: 23px; }
-.phone.sm { width: 186px; border-radius: 26px; padding: 7px; }
-.phone.sm img { border-radius: 20px; }
-.cap { margin-top: 12px; text-align: center; font: 700 25px/1.1 var(--hand); color: var(--blue); }
-.phones { display: flex; gap: 34px; align-items: flex-start; }
-.ticks { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 14px; }
-.ticks li { display: grid; grid-template-columns: 26px 1fr; }
-.ticks li::before { content: "✓"; color: var(--blue); font-weight: 700; }
-.ticks b { font-weight: 600; }
-.ticks small { display: block; color: var(--muted); font-size: 17px; }
+.phone { width: 212px; border-radius: 30px; padding: 7px; background: #1f1f1f; flex: none; }
+.phone img { display: block; width: 100%; border-radius: 24px; }
+.phone.sm { width: 184px; border-radius: 26px; padding: 6px; }
+.phone.sm img { border-radius: 21px; }
+.cap { margin-top: 12px; text-align: center; font-size: 15px; font-weight: 500; color: var(--muted); }
+.phones { display: flex; gap: 30px; align-items: flex-start; }
 
-/* 1 portada */
-.cover { flex-direction: row; align-items: center; gap: 56px; padding-right: 64px; }
-.cover .txt { flex: 1; }
-.cover .pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: var(--blue-soft); color: var(--blue); font-size: 15px; font-weight: 600; margin-bottom: 22px; }
-.agenda { position: absolute; right: 300px; bottom: 70px; width: 270px; background: var(--sheet); background-image: repeating-linear-gradient(var(--sheet) 0 34px, var(--rule) 34px 35px); border: 1px solid var(--line); border-radius: 6px 6px 6px 20px; padding: 8px 16px 12px 46px; transform: rotate(-3deg); box-shadow: 0 18px 36px -22px rgba(20,30,70,.4); }
-.agenda::before { content: ""; position: absolute; left: 34px; top: 0; bottom: 0; width: 1px; background: #e8a3a3; }
-.agenda div { font: 500 22px/35px var(--hand); color: var(--blue); white-space: nowrap; }
-.agenda .d { color: var(--ink); font-weight: 700; }
-.agenda .x { text-decoration: line-through; text-decoration-color: var(--red); text-decoration-thickness: 2px; }
-.agenda .n { color: var(--red); }
+.dots { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 16px; margin-top: 30px; }
+.dots li { position: relative; padding-left: 24px; }
+.dots li::before { content: ""; position: absolute; left: 2px; top: 0.6em; width: 8px; height: 8px; border-radius: 50%; background: var(--blue); }
+.dots b { display: block; font-weight: 700; color: var(--ink-strong); }
+.dots small { display: block; color: var(--muted); font-size: 17px; line-height: 1.45; }
 
-/* 2 problema */
-.compare { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 30px; }
-.panel { background: var(--sheet); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
-.panel-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px; }
-.count { font: 800 34px/1 var(--display); color: var(--blue); }
-.count small { font: 500 15px var(--body); color: var(--muted); }
-.chat { background: var(--chat); border-radius: 10px; padding: 12px; display: flex; flex-direction: column; gap: 6px; }
-.msg { max-width: 80%; padding: 6px 10px; border-radius: 10px; font-size: 15px; line-height: 1.3; background: #fff; align-self: flex-start; border-top-left-radius: 2px; }
-.msg.out { background: var(--out); align-self: flex-end; border-top-left-radius: 10px; border-top-right-radius: 2px; }
-.msg i { display: block; text-align: right; font-style: normal; font-size: 11px; color: var(--muted); }
-.sys { align-self: center; background: #fff; color: var(--muted); font-size: 13px; padding: 3px 10px; border-radius: 8px; }
-
-/* 3 pasos */
-.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 34px; }
-.step .num { font: 700 56px/1 var(--hand); color: var(--blue); }
-.step h3 { margin: 6px 0 8px; }
-.step p { color: var(--muted); font-size: 19px; }
-
-.split { display: flex; gap: 56px; align-items: center; flex: 1; }
+.split { display: flex; gap: 64px; align-items: center; flex: 1; }
 .split .txt { flex: 1; }
 
+/* portada */
+.cover-grid { display: flex; align-items: center; gap: 72px; flex: 1; }
+.cover-grid .txt { flex: 1; }
+.cover-grid .dot-logo { margin-bottom: 36px; }
+.cover-grid .phone { background: #10198a; }
+
+/* chats */
+.compare { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 26px; align-items: start; }
+.card { background: var(--surface); border-radius: var(--radius); padding: 24px; }
+.card-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 14px; }
+.count { font: 800 34px/1 var(--font); color: var(--blue); letter-spacing: -0.03em; }
+.count small { font: 500 15px var(--font); color: var(--muted); letter-spacing: 0; }
+.chat { background: var(--bg); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 6px; }
+.msg { max-width: 80%; padding: 7px 11px; border-radius: 12px; font-size: 15px; line-height: 1.35; background: var(--surface); align-self: flex-start; border-top-left-radius: 3px; color: var(--ink-strong); }
+.msg.out { background: var(--tint); align-self: flex-end; border-top-left-radius: 12px; border-top-right-radius: 3px; }
+.msg i { font-style: normal; font-size: 11px; color: var(--muted); margin-left: 10px; white-space: nowrap; float: right; margin-top: 5px; }
+.sys { align-self: center; background: var(--surface); color: var(--muted); font-size: 13px; padding: 3px 12px; border-radius: 999px; }
+
+/* pasos */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 36px; }
+.step { background: var(--surface); border-radius: var(--radius); padding: 28px; }
+.num { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--blue); color: #fff; font-weight: 700; font-size: 18px; margin-bottom: 18px; }
+.step h3 { margin-bottom: 10px; }
+.step p { color: var(--muted); font-size: 18px; }
+
 /* planes */
-.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 28px; }
-.plan { background: var(--sheet); border: 1.5px solid var(--line); border-radius: 14px; padding: 22px 24px; }
-.plan.featured { border-color: var(--blue); box-shadow: inset 0 0 0 1px var(--blue); }
-.price { font: 800 38px/1 var(--display); margin: 10px 0 4px; }
-.price span { font: 500 17px var(--body); color: var(--muted); }
-.plan .note { font-size: 15px; color: var(--muted); margin-bottom: 14px; min-height: 44px; }
-.plan .ticks { gap: 8px; font-size: 16px; }
-.plan .ticks li { grid-template-columns: 22px 1fr; }
+.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 30px; }
+.plan { background: var(--surface); border-radius: var(--radius); padding: 26px 26px 24px; border: 2px solid transparent; }
+.plan.featured { border-color: var(--blue); }
+.price { font: 800 40px/1 var(--font); letter-spacing: -0.03em; color: var(--ink-strong); margin: 14px 0 6px; }
+.price span { font: 500 17px var(--font); color: var(--muted); letter-spacing: 0; }
+.plan .note { font-size: 15px; color: var(--muted); min-height: 46px; }
+.plan .dots { gap: 9px; margin-top: 16px; font-size: 16px; line-height: 1.4; }
+.plan .dots li { padding-left: 20px; }
+.plan .dots li::before { width: 7px; height: 7px; top: 0.55em; }
 
 /* pro */
-.pro-chat { width: 430px; flex: none; }
+.pro-chat { width: 440px; flex: none; background: var(--surface); border-radius: var(--radius); padding: 18px; }
 .btns { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; width: 80%; }
-.btns span { background: #fff; color: var(--blue); border-radius: 10px; text-align: center; font-weight: 600; font-size: 15px; padding: 9px; }
+.btns span { background: var(--surface); color: var(--blue); border-radius: 12px; text-align: center; font-weight: 700; font-size: 15px; padding: 9px; }
 
 /* cierre */
-.contact { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 48px; margin-top: 30px; }
-.contact small { display: block; font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-.contact b { font: 700 26px var(--display); }
-.start { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 26px; }
-.start div { background: var(--sheet); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
-.start .num { font: 700 40px/1 var(--hand); color: var(--blue); }
-.start p { color: var(--muted); font-size: 17px; margin-top: 4px; }
+.contact { display: grid; grid-template-columns: repeat(4, auto); justify-content: start; gap: 18px 56px; margin-top: 44px; }
+.contact small { display: block; font-size: 13px; font-weight: 500; letter-spacing: .04em; text-transform: uppercase; color: var(--on-blue-muted); }
+.contact b { font-weight: 700; font-size: 24px; letter-spacing: -0.02em; }
+.start { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 32px; }
+.start div { background: rgb(255 255 255 / 10%); border-radius: var(--radius); padding: 22px 24px; }
+.start .num { background: #fff; color: var(--blue); margin-bottom: 14px; }
+.start p { color: var(--on-blue-muted); font-size: 17px; margin-top: 6px; }
 </style>
 </head>
 <body>
 
 <!-- 1. Portada -->
-<section class="slide cover">
-  <div class="txt">
-    <span class="pill">Turnos online para profesionales</span>
-    <div class="brand" style="font-size:22px;margin-bottom:22px">Arvox Turnos</div>
-    <h1>Tus clientes reservan solos. <span class="hl">Vos confirmás con un toque.</span></h1>
-    <p class="lead">Un link de turnos para tu Instagram o tu WhatsApp. Tus clientes eligen servicio, día y hora sin registrarse, y vos les confirmás por WhatsApp con el mensaje ya escrito.</p>
+<section class="slide blue">
+  <div class="cover-grid">
+    <div class="txt">
+      <div class="dot-logo">Arvox Turnos</div>
+      <h1>Tus clientes reservan solos. Vos confirmás con un toque.</h1>
+      <p class="lead">Un link de turnos para tu Instagram o tu WhatsApp. Tus clientes eligen servicio, día y hora sin registrarse, y vos les confirmás por WhatsApp con el mensaje ya escrito.</p>
+    </div>
+    <div class="phone"><img src="img/01-pagina.jpg" alt=""></div>
   </div>
-  <div class="phone"><img src="img/01-pagina.jpg" alt=""></div>
-  <div class="agenda" aria-hidden="true">
-    <div class="d">Jueves 26</div>
-    <div>10:00 Carla — 60'</div>
-    <div class="x">14:00 Paula</div>
-    <div>16:00 ¿Lucía? confirmar</div>
-    <div class="n">→ contestarle a Sofi!!</div>
-  </div>
-  <div class="foot"><span>De Arvox Labs · Tucumán</span><span>Diciembre de 2026</span></div>
+  <div class="foot"><img src="img/logo-horizontal-negativo.svg" alt="Arvox Labs"><span>Diciembre de 2026</span></div>
 </section>
 
 <!-- 2. El problema -->
@@ -129,29 +127,29 @@ h3 { font-size: 23px; font-weight: 700; }
   <div class="eyebrow">Lo que pasa hoy</div>
   <h2>Un turno no debería llevar siete mensajes</h2>
   <div class="compare">
-    <div class="panel">
-      <div class="panel-head"><h3>Por WhatsApp</h3><span class="count">7 <small>mensajes</small></span></div>
+    <div class="card">
+      <div class="card-head"><h3>Por WhatsApp</h3><span class="count">7 <small>mensajes</small></span></div>
       <div class="chat">
         <div class="msg">Hola! ¿Tenés turno el jueves?<i>22:47</i></div>
         <div class="msg out">Hola! El jueves tengo solo a las 10<i>8:15</i></div>
         <div class="msg">Uh, trabajo. ¿Y el viernes a la tarde?<i>9:30</i></div>
         <div class="msg out">Viernes a las 16 o a las 18<i>11:02</i></div>
         <div class="msg">Dale, 18<i>13:40</i></div>
-        <div class="msg out">Listo, te agendo ✍️<i>13:41</i></div>
+        <div class="msg out">Listo, te agendo<i>13:41</i></div>
         <div class="msg">Gracias!!<i>13:41</i></div>
       </div>
     </div>
-    <div class="panel">
-      <div class="panel-head"><h3>Con tu link</h3><span class="count">1 <small>toque tuyo</small></span></div>
+    <div class="card">
+      <div class="card-head"><h3>Con tu link</h3><span class="count">1 <small>toque tuyo</small></span></div>
       <div class="chat">
         <div class="sys">Lucía reservó desde tu link · viernes 27, 18:00</div>
         <div class="msg out">¡Hola Lucía! Tu turno de Descontracturante quedó confirmado para el viernes 27/11 a las 18:00. Si necesitás cancelarlo o cambiarlo, entrá acá: …/turno/7K2Q. ¡Nos vemos!<i>13:41</i></div>
         <div class="msg">Gracias!!<i>13:42</i></div>
       </div>
-      <p class="muted" style="font-size:16px;margin-top:14px">El cliente ve solo los horarios libres y elige. El mensaje de confirmación se arma solo y lo mandás desde tu WhatsApp de siempre.</p>
+      <p class="muted" style="font-size:16px;margin-top:16px">El cliente ve solo los horarios libres y elige. El mensaje de confirmación se arma solo y lo mandás desde tu WhatsApp de siempre.</p>
     </div>
   </div>
-  <div class="foot"><span class="brand">Arvox Turnos</span><span>2</span></div>
+  <div class="foot"><img src="img/logo-horizontal.svg" alt="Arvox Labs"><span>2</span></div>
 </section>
 
 <!-- 3. Cómo funciona -->
@@ -163,7 +161,7 @@ h3 { font-size: 23px; font-weight: 700; }
     <div class="step"><div class="num">2</div><h3>El cliente reserva</h3><p>Elige servicio, día y hora entre los horarios libres. Deja nombre y celular, sin crear cuenta, y recibe un link para cancelar o cambiar el turno.</p></div>
     <div class="step"><div class="num">3</div><h3>Vos confirmás</h3><p>Te llega un aviso al celular. Tocás «Confirmar» y se abre WhatsApp con el mensaje listo. O elegís que los turnos se confirmen solos.</p></div>
   </div>
-  <div class="foot"><span class="brand">Arvox Turnos</span><span>3</span></div>
+  <div class="foot"><img src="img/logo-horizontal.svg" alt="Arvox Labs"><span>3</span></div>
 </section>
 
 <!-- 4. El cliente -->
@@ -172,19 +170,19 @@ h3 { font-size: 23px; font-weight: 700; }
     <div class="txt">
       <div class="eyebrow">Tu cliente</div>
       <h2>Reserva en un minuto, desde el celular</h2>
-      <ul class="ticks" style="margin-top:28px">
-        <li><span><b>Tu página, con tu marca</b><small>Tu foto, tus colores, tus servicios con duración y precio.</small></span></li>
-        <li><span><b>Solo ve horarios libres</b><small>Según tu horario, tus bloqueos y los turnos tomados. Nunca dos turnos encimados.</small></span></li>
-        <li><span><b>Sin registrarse</b><small>Deja nombre y celular. Puede cambiar o cancelar hasta las horas antes que vos decidas.</small></span></li>
+      <ul class="dots">
+        <li><b>Tu página, con tu marca</b><small>Tu foto, tus colores, tus servicios con duración y precio.</small></li>
+        <li><b>Solo ve horarios libres</b><small>Según tu horario, tus bloqueos y los turnos tomados. Nunca dos turnos encimados.</small></li>
+        <li><b>Sin registrarse</b><small>Deja nombre y celular. Puede cambiar o cancelar hasta las horas antes que vos decidas.</small></li>
       </ul>
     </div>
     <div class="phones">
       <div><div class="phone sm"><img src="img/01-pagina.jpg" alt=""></div><div class="cap">Elige el servicio</div></div>
       <div><div class="phone sm"><img src="img/02-reserva-horario.jpg" alt=""></div><div class="cap">Día y hora libres</div></div>
-      <div><div class="phone sm"><img src="img/03-turno-cliente.jpg" alt=""></div><div class="cap">¡Listo!</div></div>
+      <div><div class="phone sm"><img src="img/03-turno-cliente.jpg" alt=""></div><div class="cap">Turno pedido</div></div>
     </div>
   </div>
-  <div class="foot"><span class="brand">Arvox Turnos</span><span>4</span></div>
+  <div class="foot"><img src="img/logo-horizontal.svg" alt="Arvox Labs"><span>4</span></div>
 </section>
 
 <!-- 5. Confirmar -->
@@ -198,14 +196,14 @@ h3 { font-size: 23px; font-weight: 700; }
     <div class="txt">
       <div class="eyebrow">Vos</div>
       <h2>Confirmás y recordás por WhatsApp, con un toque</h2>
-      <ul class="ticks" style="margin-top:28px">
-        <li><span><b>Avisos en el celular</b><small>Cuando entra un turno, o un cliente cancela o cambia el suyo.</small></span></li>
-        <li><span><b>El mensaje ya escrito</b><small>Se abre tu WhatsApp con la confirmación o el recordatorio. Vos solo tocás enviar.</small></span></li>
-        <li><span><b>Tus palabras</b><small>Los textos los cambiás vos, con el nombre, el día y la hora que se completan solos.</small></span></li>
+      <ul class="dots">
+        <li><b>Avisos en el celular</b><small>Cuando entra un turno, o un cliente cancela o cambia el suyo.</small></li>
+        <li><b>El mensaje ya escrito</b><small>Se abre tu WhatsApp con la confirmación o el recordatorio. Vos solo tocás enviar.</small></li>
+        <li><b>Tus palabras</b><small>Los textos los cambiás vos; el nombre, el día y la hora se completan solos.</small></li>
       </ul>
     </div>
   </div>
-  <div class="foot"><span class="brand">Arvox Turnos</span><span>5</span></div>
+  <div class="foot"><img src="img/logo-horizontal.svg" alt="Arvox Labs"><span>5</span></div>
 </section>
 
 <!-- 6. Agenda y clientes -->
@@ -214,11 +212,11 @@ h3 { font-size: 23px; font-weight: 700; }
     <div class="txt">
       <div class="eyebrow">Tu agenda</div>
       <h2>Todo en un solo lugar</h2>
-      <ul class="ticks" style="margin-top:28px">
-        <li><span><b>Agenda del día y de la semana</b><small>Y los turnos nuevos para confirmar, arriba de todo.</small></span></li>
-        <li><span><b>Turnos cargados a mano</b><small>Para quien igual te escribe: la agenda queda completa.</small></span></li>
-        <li><span><b>Bloqueos</b><small>Vacaciones o trámites, y la app te dice a qué clientes avisar.</small></span></li>
-        <li><span><b>Tu lista de clientes se arma sola</b><small>Con su historial, sus ausencias y una nota tuya.</small></span></li>
+      <ul class="dots">
+        <li><b>Agenda del día y de la semana</b><small>Y los turnos nuevos para confirmar, arriba de todo.</small></li>
+        <li><b>Turnos cargados a mano</b><small>Para quien igual te escribe: la agenda queda completa.</small></li>
+        <li><b>Bloqueos</b><small>Vacaciones o trámites, y la app te dice a qué clientes avisar.</small></li>
+        <li><b>Tu lista de clientes se arma sola</b><small>Con su historial, sus ausencias y una nota tuya.</small></li>
       </ul>
     </div>
     <div class="phones">
@@ -227,7 +225,7 @@ h3 { font-size: 23px; font-weight: 700; }
       <div><div class="phone sm"><img src="img/10-clientes.jpg" alt=""></div><div class="cap">Tus clientes</div></div>
     </div>
   </div>
-  <div class="foot"><span class="brand">Arvox Turnos</span><span>6</span></div>
+  <div class="foot"><img src="img/logo-horizontal.svg" alt="Arvox Labs"><span>6</span></div>
 </section>
 
 <!-- 7. Números -->
@@ -237,15 +235,15 @@ h3 { font-size: 23px; font-weight: 700; }
     <div class="txt">
       <div class="eyebrow">Tu negocio</div>
       <h2>Los números del mes, sin planillas</h2>
-      <ul class="ticks" style="margin-top:28px">
-        <li><span><b>Cuánto facturaste</b><small>Y la comparación con el mes anterior.</small></span></li>
-        <li><span><b>Turnos atendidos y perdidos</b><small>Cuántos clientes vinieron y cuánto se perdió por ausencias.</small></span></li>
-        <li><span><b>Seña</b><small>Por transferencia o con Mercado Pago: el cliente paga y el turno se confirma solo.</small></span></li>
-        <li><span><b>Tus turnos en tu Google Calendar</b><small>Y la app se instala en la pantalla de inicio del celular.</small></span></li>
+      <ul class="dots">
+        <li><b>Cuánto facturaste</b><small>Y la comparación con el mes anterior.</small></li>
+        <li><b>Turnos atendidos y perdidos</b><small>Cuántos clientes vinieron y cuánto se perdió por ausencias.</small></li>
+        <li><b>Seña</b><small>Por transferencia o con Mercado Pago: el cliente paga y el turno se confirma solo.</small></li>
+        <li><b>Tus turnos en tu Google Calendar</b><small>Y la app se instala en la pantalla de inicio del celular.</small></li>
       </ul>
     </div>
   </div>
-  <div class="foot"><span class="brand">Arvox Turnos</span><span>7</span></div>
+  <div class="foot"><img src="img/logo-horizontal.svg" alt="Arvox Labs"><span>7</span></div>
 </section>
 
 <!-- 8. Pro -->
@@ -255,11 +253,11 @@ h3 { font-size: 23px; font-weight: 700; }
       <div class="eyebrow">Plan Pro <span class="soon">Próximamente</span></div>
       <h2>Recordatorios que se mandan solos</h2>
       <p class="lead">El día anterior, tu cliente recibe un WhatsApp con dos botones. Si toca «No puedo ir», el turno se libera y te avisamos, así otro cliente lo puede tomar.</p>
-      <p class="lead" style="font-size:19px">Menos ausencias, y vos no tenés que mandar nada.</p>
+      <p class="lead">Menos ausencias, y vos no tenés que mandar nada.</p>
     </div>
     <div class="pro-chat">
       <div class="chat" style="padding:16px;gap:8px">
-        <div class="msg" style="font-size:16px">Hola Lucía 👋 Te recordamos tu turno de mañana, jueves 26/11 a las 16:00, con Ana Ruiz · Masajes.<i>16:00</i></div>
+        <div class="msg" style="font-size:16px">Hola Lucía. Te recordamos tu turno de mañana, jueves 26/11 a las 16:00, con Ana Ruiz · Masajes.<i>16:00</i></div>
         <div class="btns"><span>Confirmo</span><span>No puedo ir</span></div>
         <div class="msg out" style="font-size:16px">No puedo ir</div>
         <div class="msg" style="font-size:16px">Listo, liberamos tu turno. Si querés otro día, reservá de nuevo desde el link de Ana.</div>
@@ -267,7 +265,7 @@ h3 { font-size: 23px; font-weight: 700; }
       </div>
     </div>
   </div>
-  <div class="foot"><span class="brand">Arvox Turnos</span><span>8</span></div>
+  <div class="foot"><img src="img/logo-horizontal.svg" alt="Arvox Labs"><span>8</span></div>
 </section>
 
 <!-- 9. Planes -->
@@ -279,11 +277,11 @@ h3 { font-size: 23px; font-weight: 700; }
       <h3>Gratis</h3>
       <div class="price">$0</div>
       <p class="note">Para empezar, con un límite de turnos por mes.</p>
-      <ul class="ticks">
+      <ul class="dots">
         <li>Tu link de turnos con tu estilo</li>
         <li>Agenda del día y de la semana</li>
         <li>Confirmar y recordar por WhatsApp con un toque</li>
-        <li>Avisos, bloqueos, clientes</li>
+        <li>Avisos, bloqueos y clientes</li>
         <li>Seña por transferencia y Google Calendar</li>
       </ul>
     </div>
@@ -291,7 +289,7 @@ h3 { font-size: 23px; font-weight: 700; }
       <h3>Full</h3>
       <div class="price">$18.000 <span>por mes</span></div>
       <p class="note">Precio especial para quienes participen de la prueba piloto.</p>
-      <ul class="ticks">
+      <ul class="dots">
         <li>Todo lo del plan Gratis, con turnos ilimitados</li>
         <li>Seña con Mercado Pago: el cliente paga y el turno se confirma solo</li>
       </ul>
@@ -300,7 +298,7 @@ h3 { font-size: 23px; font-weight: 700; }
       <h3>Pro <span class="soon">Próximamente</span></h3>
       <div class="price">$25.000 <span>por mes</span></div>
       <p class="note">Hasta 80 turnos por mes. Sin límite de turnos: $40.000 por mes.</p>
-      <ul class="ticks">
+      <ul class="dots">
         <li>Todo lo del plan Full</li>
         <li>Recordatorios automáticos por WhatsApp el día anterior</li>
         <li>Botones «Confirmo» y «No puedo ir»: el turno se libera solo</li>
@@ -308,12 +306,12 @@ h3 { font-size: 23px; font-weight: 700; }
     </div>
   </div>
   <p class="muted" style="font-size:15px;margin-top:18px">Precios en pesos, por mes, sin costo de alta.</p>
-  <div class="foot"><span class="brand">Arvox Turnos</span><span>9</span></div>
+  <div class="foot"><img src="img/logo-horizontal.svg" alt="Arvox Labs"><span>9</span></div>
 </section>
 
 <!-- 10. Cierre -->
-<section class="slide center">
-  <div class="eyebrow">Cómo arrancamos</div>
+<section class="slide blue center">
+  <div class="dot-logo" style="font-size:22px;margin-bottom:22px">Arvox Turnos</div>
   <h2>Te armamos la página con vos</h2>
   <div class="start">
     <div><span class="num">1</span><h3>Tus datos</h3><p>Tus servicios, precios, horarios, tu foto y tus colores.</p></div>
@@ -326,7 +324,7 @@ h3 { font-size: 23px; font-weight: 700; }
     <div><small>Web</small><b>arvoxlabs.com.ar</b></div>
     <div><small>Instagram</small><b>@arvoxlabs</b></div>
   </div>
-  <div class="foot"><span class="brand">Arvox Turnos</span><span>Los nombres, servicios y precios de las capturas son ejemplos.</span></div>
+  <div class="foot"><img src="img/logo-horizontal-negativo.svg" alt="Arvox Labs"><span>Los nombres, servicios y precios de las capturas son ejemplos.</span></div>
 </section>
 
 </body>
