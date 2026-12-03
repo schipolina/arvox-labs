@@ -38,7 +38,7 @@ Avisó que es diciembre, pero quiere arrancar igual. Tiene clientes para las dos
 
 ## Decisiones pendientes (de Santiago)
 
-- [ ] Comisión: porcentaje, por cuánto tiempo y si incluye la implementación (borrador en `kit-agencia-arvox-gym.md`).
+- [x] Comisión: **20%** del abono y de la implementación (03/12/2026). Falta el plazo.
 - [ ] Precio de Arvox Turnos (la página dice «Abono mensual» sin número).
-- [ ] Demo que la agencia pueda mostrar sola: hoy la demo de Gym corre en la compu de Santiago (`demo-arvox-gym.md`).
+- [ ] Demo que la agencia pueda mostrar sola: hoy la demo de Gym corre en la compu de Santiago (`demo-arvox-gym.md`). **Pendiente** (03/12/2026): hacer una demo online.
 - [ ] Respuesta sobre las cabañas.

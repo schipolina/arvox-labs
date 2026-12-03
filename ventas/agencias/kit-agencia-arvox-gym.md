@@ -1,6 +1,6 @@
 # Kit para agencias: Arvox Gym
 
-Lo que se le manda a una agencia que vende Arvox Gym a comisión (la primera: la de Ángeles, ver `reunion-angeles-2026-12-02.md`). Sale de `../guia-comunicacion-arvox-gym.md`: si cambia la guía, cambia esto. **Borrador del 03/12/2026: la comisión todavía no está decidida.**
+Lo que se le manda a una agencia que vende Arvox Gym a comisión (la primera: la de Ángeles, ver `reunion-angeles-2026-12-02.md`). Sale de `../guia-comunicacion-arvox-gym.md`: si cambia la guía, cambia esto. **Comisión decidida el 03/12/2026: 20%.** Falta definir el plazo y la demo online.
 
 ## Qué se le manda
 
@@ -24,16 +24,16 @@ Lo que se le manda a una agencia que vende Arvox Gym a comisión (la primera: la
 - **$100.000 una sola vez** de implementación: configuración, rutinas, marca y capacitación.
 - La agencia no puede bajar el abono. Si hace falta negociar, se descuenta o regala la implementación, siempre con el OK de Santiago.
 
-## Comisión (propuesta, sin decidir)
+## Comisión (20%, decidido el 03/12/2026)
 
-| | Propuesta | Por gimnasio |
+| | Comisión | Por gimnasio |
 | --- | --- | --- |
 | Abono | **20% de cada mes que el gimnasio paga**, mientras siga siendo cliente | $12.000 por mes |
 | Implementación | **20%** | $20.000 una vez |
 
 - Se paga cuando el gimnasio pagó, dentro de los 10 días del mes siguiente.
 - Si el precio cambia, la comisión sigue siendo el 20% del precio nuevo.
-- Para decidir: si el 20% del abono es para siempre o por un plazo (por ejemplo, 24 meses), y si se cobra factura.
+- Todavía sin decidir: si el 20% del abono es para siempre o por un plazo (por ejemplo, 24 meses), y si se cobra factura.
 
 Referencia: es el mismo 20% que la agencia cobra en sus otras alianzas. Con Arvox Gym rinde mucho más que con apps baratas (20% de $4.500 son $900; acá, $12.000 por mes por gimnasio).
 
