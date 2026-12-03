@@ -11,10 +11,11 @@ Profesionales que atienden solos o con poco personal y hoy dan turnos por WhatsA
 | Material | Dónde | Para qué |
 | --- | --- | --- |
 | Página de presentación | `app-turnos/presentacion/presentacion.html` (publicada como artifact) | El link para el primer contacto: tiene un ejemplo para tocar (masajes, nutrición, barbería) |
+| PDF de venta | `ventas/arvox-turnos/Arvox-Turnos.pdf` (fuente: `arvox-turnos-ventas.html`; se regenera con `python render.py`) | Para mandar después del primer contacto. 10 páginas, con capturas reales y los planes |
 | Guía de uso | `turnos.arvoxlabs.com.ar/guia` | Para quien ya se interesó y quiere ver cómo se usa |
 | Este documento | Resumido en un mensaje (abajo) | Precio, comisión y qué no prometer |
 
-Pendiente: un PDF de venta de Turnos (como el de Gym) y una cuenta demo con link.
+Pendiente: una cuenta demo con link.
 
 ## Precio (decidido el 03/12/2026)
 
