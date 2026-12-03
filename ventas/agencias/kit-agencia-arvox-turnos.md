@@ -22,17 +22,18 @@ Pendiente: un PDF de venta de Turnos (como el de Gym) y una cuenta demo con link
 | --- | --- | --- |
 | Gratis | $0 | Con límite de turnos por mes. Link de turnos con su estilo, agenda, confirmar y recordar por WhatsApp con un toque, avisos, bloqueos, clientes, seña por transferencia, Google Calendar |
 | Completo | **$18.000 por mes** | Todo lo del gratis, con turnos ilimitados y seña con Mercado Pago |
-| Con recordatorios automáticos | **$25.000 por mes** | El Completo + recordatorios que se mandan solos por WhatsApp con botones «Confirmo» y «No puedo ir». **Próximamente: no se vende hasta que funcione** |
+| Con recordatorios automáticos | **$25.000 por mes** | El Completo + recordatorios que se mandan solos por WhatsApp con botones «Confirmo» y «No puedo ir», **hasta 80 turnos por mes** (un recordatorio por turno). **Próximamente** |
+| Con recordatorios, sin límite | **$40.000 por mes** | Lo mismo, sin tope de turnos. Para profesionales con más de 80 turnos por mes. **Próximamente** |
 
 Sin costo de implementación. Las profesionales de la prueba piloto tienen precio especial (prometido en la página).
 
 Referencia de mercado (03/12/2026): AgendaPro arranca en $13.900 por mes con recordatorios automáticos incluidos. Nuestro diferencial: la página con la marca de la profesional, sin que el cliente cree cuenta, y la confirmación desde su propio WhatsApp.
 
-Antes de lanzar el plan de $25.000: calcular cuánto cuesta cada mensaje automático de WhatsApp (lo cobra Meta) con una profesional de muchos turnos.
+Por qué el tope: cada recordatorio lo cobra Meta (US$ 0,026; ~$63 por turno con dólar tarjeta a $2.200). Con 80 turnos el plan deja lo mismo que el Completo; más arriba, se pasa al plan sin límite. Cuentas en `app-turnos/docs/idea_producto.md` (actualización del 03/12/2026).
 
 ## Comisión
 
-**20% de cada mes que la profesional paga**, mientras siga siendo cliente: $3.600 por mes en el Completo y $5.000 con recordatorios. Mismas reglas que en Gym (registro del cliente a nombre de la agencia por 60 días, pago dentro de los 10 días del mes siguiente). El plazo, igual que en Gym, está sin decidir.
+**20% de cada mes que la profesional paga**, mientras siga siendo cliente: $3.600 por mes en el Completo, $5.000 con recordatorios y $8.000 sin límite. Mismas reglas que en Gym (registro del cliente a nombre de la agencia por 60 días, pago dentro de los 10 días del mes siguiente). El plazo, igual que en Gym, está sin decidir.
 
 ## Cómo se reparte el trabajo
 
@@ -40,7 +41,7 @@ A diferencia de Gym, Turnos se puede vender sin demo en vivo: la página tiene e
 
 ## Qué no prometer
 
-- Los recordatorios automáticos ni el plan de $25.000: «Próximamente», sin fecha.
+- Los recordatorios automáticos ni los planes de $25.000 y $40.000: «Próximamente», sin fecha.
 - Reservas por noche ni varias sucursales.
 - App en la tienda: es una página que se instala en el celular.
 
@@ -52,7 +53,7 @@ A diferencia de Gym, Turnos se puede vender sin demo en vivo: la página tiene e
 • Página con un ejemplo para tocar: [link de la presentación]
 • Es para profesionales que atienden solos y hoy dan turnos por WhatsApp (nutri, kine, estética, uñas, barberías…)
 
-Precio: plan gratis para empezar (con límite de turnos) y el Completo a $18.000 por mes, con turnos ilimitados y seña con Mercado Pago. Cuando estén los recordatorios automáticos por WhatsApp, ese plan va a $25.000.
+Precio: plan gratis para empezar (con límite de turnos) y el Completo a $18.000 por mes, con turnos ilimitados y seña con Mercado Pago. Cuando estén los recordatorios automáticos por WhatsApp, va a haber dos planes más: $25.000 hasta 80 turnos por mes y $40.000 sin límite.
 
 Comisión: la misma que en Gym, 20% de cada mes que paga la profesional.
 
