@@ -1,6 +1,8 @@
 # Kit para agencias: Arvox Turnos
 
-Lo que se le manda a una agencia que vende Arvox Turnos a comisión. Precio decidido el 03/12/2026. Ver también `kit-agencia-arvox-gym.md` (mismo esquema de comisión) y `reunion-angeles-2026-12-02.md`.
+Lo que se le manda a una agencia que vende Arvox Turnos a comisión. Precio decidido el 03/12/2026.
+
+Última actualización: 03/12/2026. Ver también `kit-agencia-arvox-gym.md` (mismo esquema de comisión) y `reunion-angeles-2026-12-02.md`.
 
 ## Para quién es
 
@@ -10,8 +12,8 @@ Profesionales que atienden solos o con poco personal y hoy dan turnos por WhatsA
 
 | Material | Dónde | Para qué |
 | --- | --- | --- |
-| Página de presentación | `app-turnos/presentacion/presentacion.html` (publicada como artifact) | El link para el primer contacto: tiene un ejemplo para tocar (masajes, nutrición, barbería) |
-| PDF de venta | `ventas/arvox-turnos/Arvox-Turnos.pdf` (fuente: `arvox-turnos-ventas.html`; se regenera con `python render.py`) | Para mandar después del primer contacto. 10 páginas, con capturas reales y los planes |
+| Página de presentación | https://claude.ai/artifact/74Lkoiqq9mbZhBJVfmqzHw (fuente: `app-turnos/presentacion/presentacion.html`; se republica cuando cambia) | El link para el primer contacto: tiene un ejemplo para tocar (masajes, nutrición, barbería) y los planes |
+| PDF de venta | `ventas/arvox-turnos/Arvox-Turnos.pdf` (fuente: `arvox-turnos-ventas.html`; se regenera con `python render.py`) | Se puede mandar tal cual a la profesional. 10 páginas con la marca de Arvox Labs y el azul de Turnos: el problema, cómo funciona, capturas reales del lado del cliente y de la profesional, el plan Pro y los planes con precio |
 | Guía de uso | `turnos.arvoxlabs.com.ar/guia` | Para quien ya se interesó y quiere ver cómo se usa |
 | Este documento | Resumido en un mensaje (abajo) | Precio, comisión y qué no prometer |
 
@@ -42,7 +44,8 @@ A diferencia de Gym, Turnos se puede vender sin demo en vivo: la página tiene e
 
 ## Qué no prometer
 
-- Los recordatorios automáticos ni los planes de $25.000 y $40.000: «Próximamente», sin fecha.
+- Los recordatorios automáticos ni el plan Pro ($25.000 y $40.000): «Próximamente», sin fecha.
+- El precio especial de la prueba piloto: lo define Santiago con cada profesional.
 - Reservas por noche ni varias sucursales.
 - App en la tienda: es una página que se instala en el celular.
 
@@ -51,7 +54,8 @@ A diferencia de Gym, Turnos se puede vender sin demo en vivo: la página tiene e
 ```
 ¡Hola Ángeles! Te paso lo de Arvox Turnos:
 
-• Página con un ejemplo para tocar: [link de la presentación]
+• Presentación en PDF (adjunta), se puede mandar tal cual
+• Página con un ejemplo para tocar: https://claude.ai/artifact/74Lkoiqq9mbZhBJVfmqzHw
 • Es para profesionales que atienden solos y hoy dan turnos por WhatsApp (nutri, kine, estética, uñas, barberías…)
 
 Planes: Gratis para empezar (con límite de turnos) y Full a $18.000 por mes, con turnos ilimitados y seña con Mercado Pago. Cuando estén los recordatorios automáticos por WhatsApp, se suma el Pro: $25.000 hasta 80 turnos por mes, o $40.000 sin límite.
