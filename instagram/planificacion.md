@@ -25,6 +25,7 @@ Armado el 2/12/2026. La cuenta le habla a **dueños de gimnasios y de negocios**
 - De portada, un cuadro donde se lea la primera frase.
 - Sin feriados (el martes 8/12 queda afuera).
 - Mientras el perfil no tenga link, la dirección va escrita en la bio.
+- Los copys de Arvox Gym llevan a `arvoxlabs.com.ar/gym` (la página del producto, desde el 03/12/2026); la bio y la presentación 01, a `arvoxlabs.com.ar`.
 - Los videos del personal (A1 a A6) están en `C:\Users\santi\Documents\bmc-videos\renders\arvox\`.
 - En TikTok no hay colaboración: a BMC se lo nombra en el texto. BMC dio el visto bueno para usar su nombre (02/12/2026).
 
@@ -64,7 +65,7 @@ Conocé más en arvoxlabs.com.ar
 ¿Cómo viene tu gimnasio hoy? 📊 Los turnos, la caja del día y quién no renovó, en una sola pantalla. Desde la compu o el celu.
 
 Arvox Gym, hecho en Tucumán. Ya lo usa BMC Centro de Entrenamiento.
-arvoxlabs.com.ar
+arvoxlabs.com.ar/gym
 #ArvoxGym #SoftwareParaGimnasios #Gimnasios #Tucumán
 ```
 
@@ -72,7 +73,7 @@ arvoxlabs.com.ar
 ```
 Chau planilla de turnos 📅 Toda la semana en una pantalla, cada horario con su cupo y quién viene. ¿Se cancela una clase? Avisás por WhatsApp.
 
-Arvox Gym · arvoxlabs.com.ar
+Arvox Gym · arvoxlabs.com.ar/gym
 #ArvoxGym #SoftwareParaGimnasios #Gimnasios #Tucumán
 ```
 
@@ -80,7 +81,7 @@ Arvox Gym · arvoxlabs.com.ar
 ```
 ¿Cuánto entró hoy? 💵 Ingresos y gastos al momento, vendés un plan desde el celu y cerrás la caja con lo que contaste. Si hay diferencia, la ves.
 
-Arvox Gym · arvoxlabs.com.ar
+Arvox Gym · arvoxlabs.com.ar/gym
 #ArvoxGym #SoftwareParaGimnasios #Gimnasios #Tucumán
 ```
 
@@ -88,7 +89,7 @@ Arvox Gym · arvoxlabs.com.ar
 ```
 Todos tus alumnos en un lugar 🗂️ Su ficha con datos, plan, clases que le quedan y reservas de cada día. Sin buscar en cuadernos ni en chats.
 
-Arvox Gym · arvoxlabs.com.ar
+Arvox Gym · arvoxlabs.com.ar/gym
 #ArvoxGym #SoftwareParaGimnasios #Gimnasios #Tucumán
 ```
 
@@ -96,7 +97,7 @@ Arvox Gym · arvoxlabs.com.ar
 ```
 Para profes 🏋️ Ves quién terminó su rutina, armás la nueva con rutinas modelo, la ajustás y se la asignás. El alumno la ve en su celular.
 
-Arvox Gym · arvoxlabs.com.ar
+Arvox Gym · arvoxlabs.com.ar/gym
 #ArvoxGym #EntrenadorPersonal #Gimnasios #Tucumán
 ```
 
@@ -104,7 +105,7 @@ Arvox Gym · arvoxlabs.com.ar
 ```
 ¿Quién viene a las 19? 👀 El profe abre el turno desde el celu y ve quién se anotó, con su objetivo y sus lesiones. Llega a la clase sabiendo a quién entrena.
 
-Arvox Gym · arvoxlabs.com.ar
+Arvox Gym · arvoxlabs.com.ar/gym
 #ArvoxGym #EntrenadorPersonal #Gimnasios #Tucumán
 ```
 
@@ -114,7 +115,7 @@ Los mismos días que salen en el Instagram de BMC (5, 9, 12, 16 y 19/12), con el
 ```
 Así reservan sus turnos los alumnos de BMC 📲 Desde el celular, sin mensajes ni planillas. Si no pueden ir, cancelan y el lugar queda libre para otro.
 
-Arvox Gym · arvoxlabs.com.ar
+Arvox Gym · arvoxlabs.com.ar/gym
 #ArvoxGym #SoftwareParaGimnasios #Gimnasios #Tucumán
 ```
 Con ellos son unas 3 publicaciones por semana. Si es mucho, quedan para enero. El nombre de BMC se puede usar (visto bueno del 02/12/2026).
