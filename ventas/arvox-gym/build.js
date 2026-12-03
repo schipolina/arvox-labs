@@ -185,7 +185,7 @@ stats.forEach(([big, small], i) => {
 s.addText('Turnos, planes, caja, planificaciones, ranking y rachas: todo en uso diario.', { x: 0.7, y: 5.95, w: 11.0, h: 0.4, fontSize: 15, color: C.background2, margin: 0, isTextBox: true })
 s.addNotes('BMC la usa desde el 11/11/2026; desde el 23/11 todos sus alumnos reservan por la app, después de tres semanas de piloto con un grupo. Tenemos el visto bueno de BMC para nombrarlos.')
 
-// 9–10. Your brand, what comes next
+// 9–11. Your brand, what comes next
 const MORE = 'Con tu marca'
 pres.addSection({ title: MORE })
 s = content(MORE, 'Con tu marca', 'Tus alumnos ven tu gimnasio: tu logo, tus colores y tu ícono en el celular.', true)
@@ -203,6 +203,16 @@ s.addText('Mercado Pago', { x: 1.05, y: 2.65, w: 5.0, h: 0.7, fontSize: 32, bold
 s.addText('Ya lo estamos probando con pagos reales. Llega primero a BMC y después a cada gimnasio que lo quiera.', { x: 1.05, y: 3.5, w: 4.9, h: 1.6, fontSize: 17, color: C.background2, valign: 'top', margin: 0, isTextBox: true })
 points(s, [['Paga desde el celular', 'Elige el plan y paga con Mercado Pago'], ['Se carga solo', 'Las clases quedan cuando se aprueba el pago'], ['Vos elegís', 'Qué planes se pueden pagar desde la app'], ['La plata, a tu cuenta', 'Directo en tu Mercado Pago']], 6.9, 2.4, 5.7, { gap: 1.0 })
 s.addNotes('Está en desarrollo: el módulo de Mercado Pago ya funciona en Arvox Turnos y se probó con pagos reales; en Arvox Gym llega primero a BMC. No prometer fecha. La comisión es la de Mercado Pago y la paga el gimnasio.')
+
+// 11. Open access ("pase libre"): mock-ups from cap_mock.mjs
+s = content(MORE, '¿Tu gimnasio es de pase libre?', 'Sin turnos ni créditos: el alumno paga su cuota y entra cuando quiere.', false)
+laptop(s, 'd-ingresos', 0.6, 2.05, 6.9, 'Pantalla de ingresos del mostrador')
+phone(s, 'x-cuota', 7.85, 2.05, 4.3, 'Inicio del alumno con su cuota al día')
+phone(s, 'x-ingreso', 10.35, 2.05, 4.3, 'Ingreso registrado con el QR de la entrada')
+caption(s, 'El mostrador ve quién entra y si está al día', 0.6, 6.5, 6.9)
+caption(s, 'Su cuota, a mano', 7.65, 6.5, 2.45)
+caption(s, 'Entra con un QR', 10.15, 6.5, 2.45)
+s.addNotes('Modo pase libre: para gimnasios que cobran una cuota con acceso libre. El alumno ve si su cuota está al día, en gracia o vencida; al llegar escanea el QR de la entrada y el mostrador ve en vivo quién entra y su estado. El ingreso también cuenta para el ranking y las rachas. Son diseños sobre la app real: está en borrador (docs/especificacion_pase_libre_borrador.md), sin fecha. No prometer precio de contado y de lista ni detalles de membresías hasta responder las preguntas.')
 
 // 11–13. How we start, price, contact
 const NEXT = 'Cómo seguimos'
