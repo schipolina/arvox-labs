@@ -212,7 +212,7 @@ phone(s, 'x-ingreso', 10.35, 2.05, 4.3, 'Ingreso registrado con el QR de la entr
 caption(s, 'El mostrador ve quién entra y si está al día', 0.6, 6.5, 6.9)
 caption(s, 'Su cuota, a mano', 7.65, 6.5, 2.45)
 caption(s, 'Entra con un QR', 10.15, 6.5, 2.45)
-s.addNotes('Modo pase libre: para gimnasios que cobran una cuota con acceso libre. El alumno ve si su cuota está al día, en gracia o vencida; al llegar escanea el QR de la entrada y el mostrador ve en vivo quién entra y su estado. El ingreso también cuenta para el ranking y las rachas. Son diseños sobre la app real: está en borrador (docs/especificacion_pase_libre_borrador.md), sin fecha. No prometer precio de contado y de lista ni detalles de membresías hasta responder las preguntas.')
+s.addNotes('Modo pase libre: para gimnasios que cobran una cuota con acceso libre. El alumno ve si su cuota está al día, en gracia o vencida; al llegar escanea el QR de la entrada y el mostrador ve en vivo quién entra y su estado. El ingreso también cuenta para el ranking y las rachas. Son diseños sobre la app real: está en borrador (docs/especificacion_pase_libre_borrador.md), sin fecha. Decidido el 3/12/2026: membresías con precio de contado (efectivo y transferencia) y de lista (tarjeta y Mercado Pago), gracia de 5 días, mismo precio de Arvox Gym; la implementación incluye el cartel con el QR, diseñado con su marca, impreso y plastificado. Sin fecha todavía.')
 
 // 11–13. How we start, price, contact
 const NEXT = 'Cómo seguimos'

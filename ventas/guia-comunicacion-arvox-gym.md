@@ -113,8 +113,9 @@ Para un gimnasio de una sede (decidido el 03/12/2026):
 | Abono | **$60.000 por mes**: la app con su marca, actualizaciones, soporte por WhatsApp y copias de seguridad |
 | Implementación | **$100.000**, una sola vez: configuración, sus rutinas, su marca y capacitación |
 | Dirección propia (su dominio) | Opcional, se cotiza aparte |
+| Pase libre (cuando esté) | El mismo precio. La implementación incluye **el cartel con el QR de la entrada**: lo diseñamos con su marca, lo imprimimos en buen papel, plastificado, y se lo entregamos (decidido el 03/12/2026) |
 
-**Todavía sin decidir** (no prometer nada): ajuste por inflación, permanencia mínima, límite de alumnos, si Mercado Pago tiene costo aparte, precio para pase libre (pregunta 14 de `gym-system-managment/docs/preguntas_pase_libre.md`). Varias sedes (CEF): precio propio, en su presentación.
+**Todavía sin decidir** (no prometer nada): ajuste por inflación, permanencia mínima, límite de alumnos, si Mercado Pago tiene costo aparte. Varias sedes (CEF): precio propio, en su presentación.
 
 Margen para negociar: lo primero que se puede rebajar o regalar es la implementación, no el abono.
 
@@ -125,7 +126,7 @@ Margen para negociar: lo primero que se puede rebajar o regalar es la implementa
 - **¿Hay que pasar a mano a todos los alumnos?** No. Cada alumno se registra solo desde su celular. Las rutinas modelo las cargamos nosotros.
 - **¿De quién son los datos?** Del gimnasio. Hay copias de seguridad automáticas.
 - **¿Puedo cobrar por Mercado Pago?** Está en desarrollo: llega primero a BMC. Sin fecha.
-- **¿Sirve si somos de pase libre?** Estamos armando ese modo («Próximamente»). Lo que no depende de los turnos (caja, alumnos, planificaciones, dashboard) ya funciona.
+- **¿Sirve si somos de pase libre?** Estamos armando ese modo («Próximamente»): membresías con precio de contado y de lista, la cuota al día, en gracia o vencida, y el ingreso con un QR en la entrada (el cartel va incluido en la implementación). Lo que no depende de los turnos (caja, alumnos, planificaciones, dashboard) ya funciona.
 - **¿Cuánto tarda en estar lista?** Se acuerda al firmar. Hoy depende de terminar la instalación para varios gimnasios (`gym-system-managment/docs/plan_multisede.md`, etapa M1).
 - **¿Quién más la usa?** BMC Centro de Entrenamiento, con todos sus alumnos desde noviembre (tenemos su visto bueno para nombrarlos).
 
