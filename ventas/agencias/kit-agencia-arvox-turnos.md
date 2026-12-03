@@ -22,14 +22,14 @@ Pendiente: un PDF de venta de Turnos (como el de Gym) y una cuenta demo con link
 | --- | --- | --- |
 | Gratis | $0 | Con límite de turnos por mes. Link de turnos con su estilo, agenda, confirmar y recordar por WhatsApp con un toque, avisos, bloqueos, clientes, seña por transferencia, Google Calendar |
 | Completo | **$18.000 por mes** | Todo lo del gratis, con turnos ilimitados y seña con Mercado Pago |
-| Con recordatorios automáticos | **$25.000 por mes** | El Completo + recordatorios que se mandan solos por WhatsApp con botones «Confirmo» y «No puedo ir», **hasta 80 turnos por mes** (un recordatorio por turno). **Próximamente** |
-| Con recordatorios, sin límite | **$40.000 por mes** | Lo mismo, sin tope de turnos. Para profesionales con más de 80 turnos por mes. **Próximamente** |
+| Automático | **$25.000 por mes** | El Completo + recordatorios que se mandan solos por WhatsApp con botones «Confirmo» y «No puedo ir», **hasta 80 turnos por mes** (un recordatorio por turno). **Próximamente** |
+| Automático sin límite | **$40.000 por mes** | Lo mismo, sin tope de turnos. Para profesionales con más de 80 turnos por mes. **Próximamente** |
 
 Sin costo de implementación. Las profesionales de la prueba piloto tienen precio especial (prometido en la página).
 
 Referencia de mercado (03/12/2026): AgendaPro arranca en $13.900 por mes con recordatorios automáticos incluidos. Nuestro diferencial: la página con la marca de la profesional, sin que el cliente cree cuenta, y la confirmación desde su propio WhatsApp.
 
-Por qué el tope: cada recordatorio lo cobra Meta (US$ 0,026; ~$63 por turno con dólar tarjeta a $2.200). Con 80 turnos el plan deja lo mismo que el Completo; más arriba, se pasa al plan sin límite. Cuentas en `app-turnos/docs/idea_producto.md` (actualización del 03/12/2026).
+Un solo número de WhatsApp («Arvox») manda los recordatorios de todas las profesionales; el mensaje nombra a la profesional. Por qué el tope: cada recordatorio lo cobra Meta (US$ 0,026; ~$63 por turno con dólar tarjeta a $2.200). Con 80 turnos el plan deja lo mismo que el Completo; más arriba, se pasa al plan sin límite. Cuentas en `app-turnos/docs/idea_producto.md` (actualización del 03/12/2026).
 
 ## Comisión
 
