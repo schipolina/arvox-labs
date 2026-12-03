@@ -34,6 +34,8 @@ Arvox Gym es la app que usa BMC Centro de Entrenamiento desde noviembre: los alu
 
 Te paso tres videos cortos de cómo se ve del lado del gimnasio (los datos son de prueba).
 
+Más información en arvoxlabs.com.ar/gym
+
 Si te interesa, te la muestro funcionando en unos 20 minutos, en tu gimnasio o por videollamada, y vemos cómo se adapta a ustedes. ¿Qué día te queda cómodo?
 ```
 
@@ -145,4 +147,4 @@ Esta guía y los materiales de venta se actualizan **cada vez que cambia algo qu
 | Presentación de CEF | `ventas/cef/` | Avanza la negociación con CEF |
 | Guía de la demo | `ventas/demo-arvox-gym.md` | Cambian las pantallas o los usuarios de prueba |
 | Videos | `C:\Users\santi\Documents\bmc-videos` | Cambia mucho una pantalla que muestran |
-| Página de Arvox Gym | Pendiente (en `arvoxlabs-web`) | Igual que la presentación |
+| Página de Arvox Gym | `arvoxlabs.com.ar/gym` (`arvoxlabs-web/gym/index.html`; imágenes: `WEB=1 node capture.mjs`, `WEB=1 node cap_mock.mjs` y `python web.py` en `ventas/arvox-gym/`, con cabecera «TU GIMNASIO» en lugar del logo de BMC) | Igual que la presentación. No nombra a BMC (como la página principal) |

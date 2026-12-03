@@ -6,7 +6,10 @@ import { webkit } from 'playwright-core'
 import { mkdirSync } from 'node:fs'
 
 const BASE = 'http://localhost:5173'
-const OUT = 'capturas'
+// WEB=1: every screen with a neutral header ("TU GIMNASIO", app green) into web/, for arvoxlabs.com.ar/gym
+const WEB = !!process.env.WEB
+const OUT = WEB ? 'web' : 'capturas'
+const NEUTRAL = ['web', '#A6CE38', '#B9DB5E', '#8DB02A', '#111', '#1F2A0A']
 mkdirSync(OUT, { recursive: true })
 
 // Alternative brands for the "con tu marca" slide: [file, main color, hover, active, text on it, tint]
@@ -19,7 +22,7 @@ const brandCss = ([, c, h, a, on, tint]) =>
 
 const browser = await webkit.launch()
 
-async function login(email, mobile, brand) {
+async function login(email, mobile, brand = WEB ? NEUTRAL : undefined) {
   const ctx = await browser.newContext(
     mobile
       ? { viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, hasTouch: true }
@@ -42,11 +45,15 @@ async function login(email, mobile, brand) {
     }, { css: brandCss(brand), color: brand[1] })
   }
   const page = await ctx.newPage()
-  await page.goto(`${BASE}/login`); await page.getByLabel('Email').waitFor()
-  await page.getByLabel('Email').fill(email)
-  await page.getByLabel('Contraseña', { exact: true }).fill('demo-bmc-123')
-  await page.getByRole('button', { name: 'Entrar' }).click()
-  await page.waitForURL((u) => !u.pathname.startsWith('/login')); await page.waitForTimeout(1200)
+  // Up to three tries: now and then the first login gets a CSRF error
+  for (let attempt = 1; ; attempt++) {
+    await page.goto(`${BASE}/login`); await page.getByLabel('Email').waitFor(); await page.waitForTimeout(500)
+    await page.getByLabel('Email').fill(email)
+    await page.getByLabel('Contraseña', { exact: true }).fill('demo-bmc-123')
+    await page.getByRole('button', { name: 'Entrar' }).click()
+    try { await page.waitForURL((u) => !u.pathname.startsWith('/login'), { timeout: 8000 }); break } catch (e) { if (attempt === 3) throw e }
+  }
+  await page.waitForTimeout(1200)
   for (const name of ['Ahora no', 'Saltar', 'Cerrar']) { try { await page.getByRole('button', { name }).click({ timeout: 600 }) } catch {} }
   return page
 }

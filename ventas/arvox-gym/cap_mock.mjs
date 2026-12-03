@@ -2,8 +2,13 @@
 // app repo), drawn over real screens of the app with its own styles. node cap_mock.mjs → capturas/x-*.png
 // Same requirements as capture.mjs: local app on the FAKE database bmc_videos.
 import { webkit } from 'playwright-core'
+import { mkdirSync } from 'node:fs'
 
 const BASE = 'http://localhost:5173'
+// WEB=1: neutral header ("TU GIMNASIO") into web/, for arvoxlabs.com.ar/gym
+const WEB = !!process.env.WEB
+const OUT = WEB ? 'web' : 'capturas'
+mkdirSync(OUT, { recursive: true })
 const browser = await webkit.launch()
 async function login(email, mobile) {
   const ctx = await browser.newContext(
@@ -11,16 +16,32 @@ async function login(email, mobile) {
       ? { viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, hasTouch: true }
       : { viewport: { width: 1280, height: 800 }, deviceScaleFactor: 2 },
   )
+  if (WEB) {
+    await ctx.addInitScript(() => {
+      const apply = () => {
+        const a = document.querySelector('header a[aria-label="Ir al inicio"]')
+        if (a && !a.dataset.demo) {
+          a.dataset.demo = '1'; a.style.textDecoration = 'none'
+          a.innerHTML = '<span style="display:flex;align-items:center;gap:10px"><span style="width:36px;height:36px;border-radius:50%;background:#A6CE38;display:inline-block"></span><span style="font-family:var(--font-display);font-weight:700;font-size:22px;letter-spacing:.04em;color:#F2F2F2">TU <span style="color:#A6CE38">GIMNASIO</span></span></span>'
+        }
+      }
+      new MutationObserver(apply).observe(document, { childList: true, subtree: true })
+    })
+  }
   const page = await ctx.newPage()
-  await page.goto(`${BASE}/login`); await page.getByLabel('Email').waitFor()
-  await page.getByLabel('Email').fill(email)
-  await page.getByLabel('Contraseña', { exact: true }).fill('demo-bmc-123')
-  await page.getByRole('button', { name: 'Entrar' }).click()
-  await page.waitForURL((u) => !u.pathname.startsWith('/login')); await page.waitForTimeout(1200)
+  // Up to three tries: now and then the first login gets a CSRF error
+  for (let attempt = 1; ; attempt++) {
+    await page.goto(`${BASE}/login`); await page.getByLabel('Email').waitFor(); await page.waitForTimeout(500)
+    await page.getByLabel('Email').fill(email)
+    await page.getByLabel('Contraseña', { exact: true }).fill('demo-bmc-123')
+    await page.getByRole('button', { name: 'Entrar' }).click()
+    try { await page.waitForURL((u) => !u.pathname.startsWith('/login'), { timeout: 8000 }); break } catch (e) { if (attempt === 3) throw e }
+  }
+  await page.waitForTimeout(1200)
   for (const name of ['Ahora no', 'Saltar', 'Cerrar']) { try { await page.getByRole('button', { name }).click({ timeout: 600 }) } catch {} }
   return page
 }
-const shot = async (page, name) => { await page.waitForTimeout(800); await page.screenshot({ path: `capturas/${name}.png` }) }
+const shot = async (page, name) => { await page.waitForTimeout(800); await page.screenshot({ path: `${OUT}/${name}.png` }) }
 
 const HELPERS = () => {
   const cls = [...document.querySelectorAll('[class*="_card_"]')][0]?.className || ''

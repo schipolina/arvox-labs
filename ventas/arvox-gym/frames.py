@@ -1,4 +1,5 @@
-"""Phone and laptop frames for the deck captures: python frames.py (all of capturas/ → marcos/)."""
+"""Phone and laptop frames for the deck captures: python frames.py (all of capturas/ → marcos/).
+web.py uses frame_all for the arvoxlabs.com.ar/gym images."""
 from pathlib import Path
 from PIL import Image, ImageDraw
 
@@ -24,7 +25,12 @@ def laptop(src, out):
     d.rounded_rectangle((W // 2 + 80 - 220, H, W // 2 + 80 + 220, H + 22), 12, fill=(40, 40, 40, 255))
     im.save(out)
 
-Path('marcos').mkdir(exist_ok=True)
-for f in Path('capturas').glob('*.png'):
-    (phone if f.name.startswith(('m-', 'x-')) else laptop)(f, Path('marcos') / f.name)
-print('ok')
+def frame_all(src='capturas', dst='marcos'):
+    Path(dst).mkdir(exist_ok=True)
+    for f in Path(src).glob('*.png'):
+        (phone if f.name.startswith(('m-', 'x-')) else laptop)(f, Path(dst) / f.name)
+
+
+if __name__ == '__main__':
+    frame_all()
+    print('ok')
