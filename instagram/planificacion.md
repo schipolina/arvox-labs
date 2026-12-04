@@ -10,6 +10,7 @@ Pendiente de armar con Santiago (decidido el 30/11/2026: primero el post de pres
 | 01 | Presentación: qué hace Arvox Labs | `01-presentacion/` | Listo (versión clara y oscura) |
 | 02 | Historia: nuevo cliente, BMC (Arvox GYM × BMC) | `02-historia-bmc/` | Publicada en Colaboración con BMC |
 | — | Carrusel «La nueva app de BMC», en Colaboración (@bmc.entrenamiento × @arvoxlabs) | `bmc-videos` | Publicado (02/12/2026) |
+| — | Reel 1 · Reservá tu turno: en Instagram, Colaboración (@bmc.entrenamiento × @arvoxlabs); en TikTok de @arvoxlabs, con el copy para el dueño | `bmc-videos/renders/01-reserva-tu-turno.mp4` | Publicado (04/12/2026) |
 
 ## Colaboraciones con BMC (en @bmc.entrenamiento, invitando a @arvoxlabs)
 
@@ -35,17 +36,28 @@ Software simple para gimnasios y negocios 💻 Tucumán
 arvoxlabs.com.ar
 ```
 
-| Día | Pieza | Archivo |
-|---|---|---|
-| Jueves 3/12 | 01 · Presentación (publicación de fotos) | `01-presentacion/arvoxlabs-post01-oscuro.png` |
-| Viernes 4/12 | A1 · Tu gimnasio de un vistazo | `A1-tu-gimnasio-de-un-vistazo.mp4` |
-| Lunes 7/12 | A2 · Turnos sin planillas | `A2-turnos-sin-planillas.mp4` |
-| Viernes 11/12 | A3 · La caja cerrada en minutos | `A3-la-caja-cerrada-en-minutos.mp4` |
-| Martes 15/12 | A4 · Tus alumnos y sus planes | `A4-tus-alumnos-y-sus-planes.mp4` |
-| Viernes 18/12 | A5 · Armá la planificación | `A5-arma-la-planificacion.mp4` |
-| Martes 22/12 | A6 · Quién viene hoy | `A6-quien-viene-hoy.mp4` |
+**Cronograma** (rehecho el 4/12/2026, después de publicar el reel 1 ese día). Se intercalan las dos series: los videos A (del personal, le hablan al dueño: venden) y los reels de BMC (la prueba de que un gimnasio real lo usa). Cada A sale después de su reel de BMC («lo mismo, del lado del gimnasio»); por eso A5 va antes que A4. Nunca dos el mismo día.
 
-Horario: de 19 a 20 h los días de semana. Después del 22/12, mirar las estadísticas de TikTok (qué se vio completo y de dónde llegó la gente) y decidir el ritmo del verano.
+| Día | Hora | Pieza | Dónde |
+|---|---|---|---|
+| Viernes 4/12 | — | ✅ BMC 1 · Reservá tu turno | Publicado: Instagram (Colaboración) y TikTok |
+| Sábado 5/12 | 11 a 12 h | A1 · Tu gimnasio de un vistazo (presentación de la serie) | Instagram y TikTok de @arvoxlabs |
+| Lunes 7/12 | 19 a 20 h | A2 · Turnos sin planillas (par de BMC 1) | Instagram y TikTok de @arvoxlabs |
+| Miércoles 9/12 | 19 a 20 h | BMC 3 · Racha y ranking | Instagram (Colaboración) y TikTok |
+| Viernes 11/12 | 19 a 20 h | A3 · La caja cerrada en minutos | Instagram y TikTok de @arvoxlabs |
+| Sábado 12/12 | 11 a 12 h | BMC 2 · Tu rutina en el celu | Instagram (Colaboración) y TikTok |
+| Martes 15/12 | 19 a 20 h | A5 · Armá la planificación (quién arma esa rutina) | Instagram y TikTok de @arvoxlabs |
+| Miércoles 16/12 | 19 a 20 h | BMC 4 · Compartí tu entreno | Instagram (Colaboración) y TikTok |
+| Viernes 18/12 | 19 a 20 h | A4 · Tus alumnos y sus planes | Instagram y TikTok de @arvoxlabs |
+| Sábado 19/12 | 11 a 12 h | BMC 5 · ¿Cuántas clases te quedan? (lo que ve el alumno de su plan) | Instagram (Colaboración) y TikTok |
+| Martes 22/12 | 19 a 20 h | A6 · Quién viene hoy (cierre de la tanda) | Instagram y TikTok de @arvoxlabs |
+
+- **Instagram:** los reels de BMC se suben desde @bmc.entrenamiento como Colaboración y aparecen solos en el perfil de @arvoxlabs: no subirlos de nuevo. Los A se suben desde @arvoxlabs y se comparten en historias con el sticker de enlace a `arvoxlabs.com.ar/gym`.
+- **TikTok:** todo desde @arvoxlabs; los de BMC con el copy para el dueño (abajo).
+- **Fijados:** en Instagram, A1 (y el carrusel de BMC si deja); en TikTok, A1 y BMC 1.
+- Los archivos de A1 a A6 son `bmc-videos/renders/arvox/A1-tu-gimnasio-de-un-vistazo.mp4` y siguientes; la presentación 01 (`01-presentacion/`) queda para cuando haga falta.
+
+Horario: de 19 a 20 h los días de semana y de 11 a 12 h los sábados. Después del 22/12, mirar las estadísticas de TikTok (qué se vio completo y de dónde llegó la gente) y decidir el ritmo del verano.
 
 ### Copys
 
@@ -60,7 +72,7 @@ Conocé más en arvoxlabs.com.ar
 #ArvoxLabs #Tucumán #Pymes #HechoEnTucumán
 ```
 
-**A1 · Tu gimnasio de un vistazo** (viernes 4/12):
+**A1 · Tu gimnasio de un vistazo** (sábado 5/12):
 ```
 ¿Cómo viene tu gimnasio hoy? 📊 Los turnos, la caja del día y quién no renovó, en una sola pantalla. Desde la compu o el celu.
 
@@ -85,7 +97,7 @@ Arvox Gym · arvoxlabs.com.ar/gym
 #ArvoxGym #SoftwareParaGimnasios #Gimnasios #Tucumán
 ```
 
-**A4 · Tus alumnos y sus planes** (martes 15/12):
+**A4 · Tus alumnos y sus planes** (viernes 18/12):
 ```
 Todos tus alumnos en un lugar 🗂️ Su ficha con datos, plan, clases que le quedan y reservas de cada día. Sin buscar en cuadernos ni en chats.
 
@@ -93,7 +105,7 @@ Arvox Gym · arvoxlabs.com.ar/gym
 #ArvoxGym #SoftwareParaGimnasios #Gimnasios #Tucumán
 ```
 
-**A5 · Armá la planificación** (viernes 18/12):
+**A5 · Armá la planificación** (martes 15/12):
 ```
 Para profes 🏋️ Ves quién terminó su rutina, armás la nueva con rutinas modelo, la ajustás y se la asignás. El alumno la ve en su celular.
 
@@ -109,7 +121,7 @@ Arvox Gym · arvoxlabs.com.ar/gym
 #ArvoxGym #EntrenadorPersonal #Gimnasios #Tucumán
 ```
 
-### Opcional: los reels del alumno de BMC
+### Los reels del alumno de BMC en TikTok
 
 Los mismos días que salen en el Instagram de BMC, con el copy pensado para el dueño (no el del alumno: en esta cuenta el link es el de Arvox Gym, no el de la app de BMC). Todos cierran igual:
 ```
@@ -119,13 +131,13 @@ Arvox Gym · arvoxlabs.com.ar/gym
 
 | Reel | Día | Primera línea |
 |---|---|---|
-| 1 · Reservá tu turno | sábado 5/12 | Así reservan sus turnos los alumnos de BMC 📲 Desde el celular, sin mensajes ni planillas. Si no pueden ir, cancelan y el lugar queda libre para otro. |
+| 1 · Reservá tu turno | viernes 4/12 (publicado) | Así reservan sus turnos los alumnos de BMC 📲 Desde el celular, sin mensajes ni planillas. Si no pueden ir, cancelan y el lugar queda libre para otro. |
 | 3 · Tu racha y el ranking | miércoles 9/12 | Los alumnos de BMC ya no quieren cortar la racha 🔥 Cada uno ve cuántas semanas seguidas viene y su puesto en el ranking del mes. |
 | 2 · Tu rutina en el celu | sábado 12/12 | Así ven su rutina los alumnos de BMC 🏋️ Series, repeticiones y peso sugerido en el celu. Marcan «Completada» y el profe ve cuánto avanzaron. |
 | 4 · Compartí tu entreno | miércoles 16/12 | Los alumnos de BMC comparten su entreno 📸 La app les arma la foto con el logo del gimnasio, lista para sus historias. Tu gimnasio, en las redes de tus alumnos. |
 | 5 · ¿Cuántas clases te quedan? | sábado 19/12 | «¿Cuántas clases me quedan?» 🎟️ Los alumnos de BMC lo ven en la app: sus clases, cuándo vence el plan y cada clase que usaron. Menos preguntas en recepción. |
 
-Con ellos son unas 3 publicaciones por semana. Si es mucho, quedan para enero. El nombre de BMC se puede usar (visto bueno del 02/12/2026).
+Con ellos son unas 3 publicaciones por semana (ver el cronograma). El nombre de BMC se puede usar (visto bueno del 02/12/2026).
 
 ## Ideas sueltas (de `novedades.md`)
 
