@@ -111,13 +111,20 @@ Arvox Gym · arvoxlabs.com.ar/gym
 
 ### Opcional: los reels del alumno de BMC
 
-Los mismos días que salen en el Instagram de BMC (5, 9, 12, 16 y 19/12), con el copy pensado para el dueño. Por ejemplo, para el reel 1:
+Los mismos días que salen en el Instagram de BMC, con el copy pensado para el dueño (no el del alumno: en esta cuenta el link es el de Arvox Gym, no el de la app de BMC). Todos cierran igual:
 ```
-Así reservan sus turnos los alumnos de BMC 📲 Desde el celular, sin mensajes ni planillas. Si no pueden ir, cancelan y el lugar queda libre para otro.
-
 Arvox Gym · arvoxlabs.com.ar/gym
 #ArvoxGym #SoftwareParaGimnasios #Gimnasios #Tucumán
 ```
+
+| Reel | Día | Primera línea |
+|---|---|---|
+| 1 · Reservá tu turno | sábado 5/12 | Así reservan sus turnos los alumnos de BMC 📲 Desde el celular, sin mensajes ni planillas. Si no pueden ir, cancelan y el lugar queda libre para otro. |
+| 3 · Tu racha y el ranking | miércoles 9/12 | Los alumnos de BMC ya no quieren cortar la racha 🔥 Cada uno ve cuántas semanas seguidas viene y su puesto en el ranking del mes. |
+| 2 · Tu rutina en el celu | sábado 12/12 | Así ven su rutina los alumnos de BMC 🏋️ Series, repeticiones y peso sugerido en el celu. Marcan «Completada» y el profe ve cuánto avanzaron. |
+| 4 · Compartí tu entreno | miércoles 16/12 | Los alumnos de BMC comparten su entreno 📸 La app les arma la foto con el logo del gimnasio, lista para sus historias. Tu gimnasio, en las redes de tus alumnos. |
+| 5 · ¿Cuántas clases te quedan? | sábado 19/12 | «¿Cuántas clases me quedan?» 🎟️ Los alumnos de BMC lo ven en la app: sus clases, cuándo vence el plan y cada clase que usaron. Menos preguntas en recepción. |
+
 Con ellos son unas 3 publicaciones por semana. Si es mucho, quedan para enero. El nombre de BMC se puede usar (visto bueno del 02/12/2026).
 
 ## Ideas sueltas (de `novedades.md`)
