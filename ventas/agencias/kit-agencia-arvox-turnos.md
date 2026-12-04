@@ -20,16 +20,18 @@ Profesionales que atienden solos o con poco personal y hoy dan turnos por WhatsA
 
 La demo tiene un límite: **5 demos por día desde una misma conexión** (todos los equipos de un mismo wifi cuentan juntos). Si la agencia va a mostrarla a muchas profesionales desde su oficina, avisar a Santiago para subir el límite.
 
-## Precio (decidido el 03/12/2026)
+## Precio (decidido el 03/12/2026; plan Base el 04/12/2026)
+
+No hay plan gratis: **el primer mes es gratis** y después la profesional paga su plan.
 
 | Plan | Precio | Qué incluye |
 | --- | --- | --- |
-| Gratis | $0 | Con límite de turnos por mes. Link de turnos con su estilo, agenda, confirmar y recordar por WhatsApp con un toque, avisos, bloqueos, clientes, seña por transferencia, Google Calendar |
-| Full | **$18.000 por mes** | Todo lo del gratis, con turnos ilimitados y seña con Mercado Pago |
+| Base | **$15.000 por mes** (el primer mes, gratis) | Turnos ilimitados, link de turnos con su estilo, agenda, confirmar y recordar por WhatsApp con un toque, avisos, bloqueos, clientes, seña por transferencia, Google Calendar |
+| Full | **$18.000 por mes** | Todo lo del plan Base y seña con Mercado Pago |
 | Pro | **$25.000 por mes** | El Full + recordatorios que se mandan solos por WhatsApp con botones «Confirmo» y «No puedo ir», **hasta 80 turnos por mes** (un recordatorio por turno). **Próximamente** |
 | Pro sin límite | **$40.000 por mes** | Lo mismo, sin tope de turnos. Para profesionales con más de 80 turnos por mes. **Próximamente** |
 
-Sin costo de implementación. Las profesionales de la prueba piloto tienen precio especial (prometido en la página).
+Sin costo de implementación. La prueba piloto también tiene el primer mes gratis y después paga como todos.
 
 Referencia de mercado (03/12/2026): AgendaPro arranca en $13.900 por mes con recordatorios automáticos incluidos. Nuestro diferencial: la página con la marca de la profesional, sin que el cliente cree cuenta, y la confirmación desde su propio WhatsApp.
 
@@ -37,16 +39,15 @@ Un solo número de WhatsApp («Arvox») manda los recordatorios de todas las pro
 
 ## Comisión
 
-**20% de cada mes que la profesional paga**, mientras siga siendo cliente: $3.600 por mes en el Full, $5.000 en el Pro y $8.000 en el Pro sin límite. Mismas reglas que en Gym (registro del cliente a nombre de la agencia por 60 días, pago dentro de los 10 días del mes siguiente). El plazo, igual que en Gym, está sin decidir.
+**20% de cada mes que la profesional paga**, mientras siga siendo cliente: $3.000 por mes en el Base, $3.600 en el Full, $5.000 en el Pro y $8.000 en el Pro sin límite. Mismas reglas que en Gym (registro del cliente a nombre de la agencia por 60 días, pago dentro de los 10 días del mes siguiente). El plazo, igual que en Gym, está sin decidir.
 
 ## Cómo se reparte el trabajo
 
-A diferencia de Gym, Turnos se puede vender sin demo en vivo: la página tiene el ejemplo para tocar y la demo online deja probar la app entera. La agencia manda los links y, si la profesional se interesa, le pasa el contacto a Santiago, que arma su página con ella (en la prueba piloto, gratis y juntos). Quien pide la demo ya nos deja su WhatsApp: conviene avisar a Santiago qué profesionales vienen de la agencia, para registrarlas a su nombre.
+A diferencia de Gym, Turnos se puede vender sin demo en vivo: la página tiene el ejemplo para tocar y la demo online deja probar la app entera. La agencia manda los links y, si la profesional se interesa, le pasa el contacto a Santiago, que arma su página con ella (el primer mes es gratis). Quien pide la demo ya nos deja su WhatsApp: conviene avisar a Santiago qué profesionales vienen de la agencia, para registrarlas a su nombre.
 
 ## Qué no prometer
 
 - Los recordatorios automáticos ni el plan Pro ($25.000 y $40.000): «Próximamente», sin fecha.
-- El precio especial de la prueba piloto: lo define Santiago con cada profesional.
 - Reservas por noche ni varias sucursales.
 - App en la tienda: es una página que se instala en el celular.
 - Que la demo se conserva: se borra sola a las 48 horas. Lo que cargue ahí no pasa a su cuenta real.
@@ -61,7 +62,7 @@ A diferencia de Gym, Turnos se puede vender sin demo en vivo: la página tiene e
 • Demo para probarla entera: https://turnos.arvoxlabs.com.ar/demo (cada una arma su negocio de ejemplo y lo usa 48 horas)
 • Es para profesionales que atienden solos y hoy dan turnos por WhatsApp (nutri, kine, estética, uñas, barberías…)
 
-Planes: Gratis para empezar (con límite de turnos) y Full a $18.000 por mes, con turnos ilimitados y seña con Mercado Pago. Cuando estén los recordatorios automáticos por WhatsApp, se suma el Pro: $25.000 hasta 80 turnos por mes, o $40.000 sin límite.
+Planes: Base a $15.000 por mes y Full a $18.000 (suma la seña con Mercado Pago), los dos con turnos ilimitados. El primer mes es gratis. Cuando estén los recordatorios automáticos por WhatsApp, se suma el Pro: $25.000 hasta 80 turnos por mes, o $40.000 sin límite.
 
 Comisión: la misma que en Gym, 20% de cada mes que paga la profesional.
 
