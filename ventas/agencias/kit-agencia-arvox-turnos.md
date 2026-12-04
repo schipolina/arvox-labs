@@ -2,7 +2,7 @@
 
 Lo que se le manda a una agencia que vende Arvox Turnos a comisión. Precio decidido el 03/12/2026.
 
-Última actualización: 03/12/2026. Ver también `kit-agencia-arvox-gym.md` (mismo esquema de comisión) y `reunion-angeles-2026-12-02.md`.
+Última actualización: 04/12/2026 (demo online). Ver también `kit-agencia-arvox-gym.md` (mismo esquema de comisión) y `reunion-angeles-2026-12-02.md`.
 
 ## Para quién es
 
@@ -14,10 +14,11 @@ Profesionales que atienden solos o con poco personal y hoy dan turnos por WhatsA
 | --- | --- | --- |
 | Página de presentación | https://claude.ai/artifact/74Lkoiqq9mbZhBJVfmqzHw (fuente: `app-turnos/presentacion/presentacion.html`; se republica cuando cambia) | El link para el primer contacto: tiene un ejemplo para tocar (masajes, nutrición, barbería) y los planes |
 | PDF de venta | `ventas/arvox-turnos/Arvox-Turnos.pdf` (fuente: `arvox-turnos-ventas.html`; se regenera con `python render.py`) | Se puede mandar tal cual a la profesional. 10 páginas con la marca de Arvox Labs y el azul de Turnos: el problema, cómo funciona, capturas reales del lado del cliente y de la profesional, el plan Pro y los planes con precio |
+| Demo online | https://turnos.arvoxlabs.com.ar/demo | La profesional responde cinco preguntas y entra a su propio negocio de ejemplo (agenda, clientes, resumen) por 48 horas. Puede reservar como cliente desde su celular y ver cómo le llega el turno. Nos llegan sus datos para escribirle |
 | Guía de uso | `turnos.arvoxlabs.com.ar/guia` | Para quien ya se interesó y quiere ver cómo se usa |
 | Este documento | Resumido en un mensaje (abajo) | Precio, comisión y qué no prometer |
 
-Pendiente: una cuenta demo con link.
+La demo tiene un límite: **5 demos por día desde una misma conexión** (todos los equipos de un mismo wifi cuentan juntos). Si la agencia va a mostrarla a muchas profesionales desde su oficina, avisar a Santiago para subir el límite.
 
 ## Precio (decidido el 03/12/2026)
 
@@ -40,7 +41,7 @@ Un solo número de WhatsApp («Arvox») manda los recordatorios de todas las pro
 
 ## Cómo se reparte el trabajo
 
-A diferencia de Gym, Turnos se puede vender sin demo en vivo: la página tiene el ejemplo para tocar. La agencia manda el link y, si la profesional se interesa, le pasa el contacto a Santiago, que arma su página con ella (en la prueba piloto, gratis y juntos).
+A diferencia de Gym, Turnos se puede vender sin demo en vivo: la página tiene el ejemplo para tocar y la demo online deja probar la app entera. La agencia manda los links y, si la profesional se interesa, le pasa el contacto a Santiago, que arma su página con ella (en la prueba piloto, gratis y juntos). Quien pide la demo ya nos deja su WhatsApp: conviene avisar a Santiago qué profesionales vienen de la agencia, para registrarlas a su nombre.
 
 ## Qué no prometer
 
@@ -48,6 +49,7 @@ A diferencia de Gym, Turnos se puede vender sin demo en vivo: la página tiene e
 - El precio especial de la prueba piloto: lo define Santiago con cada profesional.
 - Reservas por noche ni varias sucursales.
 - App en la tienda: es una página que se instala en el celular.
+- Que la demo se conserva: se borra sola a las 48 horas. Lo que cargue ahí no pasa a su cuenta real.
 
 ## Mensaje para mandarle a la agencia
 
@@ -56,6 +58,7 @@ A diferencia de Gym, Turnos se puede vender sin demo en vivo: la página tiene e
 
 • Presentación en PDF (adjunta), se puede mandar tal cual
 • Página con un ejemplo para tocar: https://claude.ai/artifact/74Lkoiqq9mbZhBJVfmqzHw
+• Demo para probarla entera: https://turnos.arvoxlabs.com.ar/demo (cada una arma su negocio de ejemplo y lo usa 48 horas)
 • Es para profesionales que atienden solos y hoy dan turnos por WhatsApp (nutri, kine, estética, uñas, barberías…)
 
 Planes: Gratis para empezar (con límite de turnos) y Full a $18.000 por mes, con turnos ilimitados y seña con Mercado Pago. Cuando estén los recordatorios automáticos por WhatsApp, se suma el Pro: $25.000 hasta 80 turnos por mes, o $40.000 sin límite.
